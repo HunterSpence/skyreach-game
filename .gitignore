@@ -1,0 +1,37 @@
+# Reference footage of other games: NEVER committed (stays on this PC only)
+reference/
+*.mp4
+*.mov
+*.MOV
+*.m4v
+
+# Build / deps
+node_modules/
+dist/
+build/
+.vite/
+android/app/build/
+ios/App/Pods/
+
+# Secrets (signing keys, API keys) never in git
+.env
+.env.*
+*.p8
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+secrets/
+
+# Test / build output
+test-results/
+playwright-report/
+game/dist/
+
+# Local tool logs
+tools/gpu_guard.log
+tools/__pycache__/
+docs/assets/style-samples/*.png
+game/artifacts/
+tools/assets/__pycache__/
+tools/.gpu_ok

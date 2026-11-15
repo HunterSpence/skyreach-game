@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skyreach title lab</title>
+<style>
+  /* dev only: a dark battle-like box for the floor-cleared banner, a button row to fire it, and the title mounted over everything */
+  html, body { height: 100%; margin: 0; background: #060913; color: #f2f6ff; font: 14px system-ui, sans-serif; }
+  #lab { position: fixed; inset: 0; display: grid; grid-template-rows: auto minmax(0, 1fr); }
+  .bar { display: flex; gap: 8px; padding: 8px; }
+  .bar button { padding: 10px 14px; border-radius: 10px; border: 1px solid #456; background: #14203c; color: inherit; font: inherit; }
+  #battle { position: relative; margin: 0 8px 8px; border-radius: 14px; overflow: hidden; background: linear-gradient(180deg, #1c2f66, #0b1022 70%); }
+  #guard { position: absolute; right: 12px; bottom: 12px; width: 84px; height: 84px; border-radius: 50%; background: #2a7; opacity: 0.8; }
+</style>
+</head>
+<body>
+<div id="lab">
+  <div class="bar" id="bar"></div>
+  <div id="battle"><div id="guard"></div></div>
+</div>
+<script type="module" src="/src/ui/title-lab.ts"></script>
+</body>
+</html>

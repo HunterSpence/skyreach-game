@@ -1,0 +1,5 @@
+{
+  // Typechecks the e2e slice (the root tsconfig includes src only): npx tsc --noEmit -p tests/e2e
+  "extends": "../../tsconfig.json",
+  "include": ["./**/*.ts", "../../playwright.config.ts", "../../scripts/planted-fault.ts"]
+}

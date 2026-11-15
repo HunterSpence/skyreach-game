@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skyreach battle lab</title>
+<style>
+  * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
+  html, body { margin: 0; height: 100%; background: #0b0f1e; color: #e8ecff; font: 600 14px ui-rounded, "SF Pro Rounded", system-ui, sans-serif; overscroll-behavior: none; }
+  #app { width: 402px; margin: 0 auto; }
+  /* stand-ins for B2's battle container and DOM HUD (same test ids) so the overlay layout is realistic */
+  #battle { position: relative; width: 402px; height: 402px; overflow: hidden; }
+  #tap { position: absolute; inset: 0; z-index: 1; touch-action: manipulation; }
+  #fl { position: absolute; z-index: 2; left: 10px; top: 8px; padding: 6px 12px; border-radius: 14px; background: rgba(12,16,38,.6); border: 1px solid rgba(255,255,255,.18); font-size: 15px; pointer-events: none; }
+  #abil { position: absolute; z-index: 2; left: 0; right: 0; bottom: 8px; display: flex; justify-content: center; gap: 14px; pointer-events: none; }
+  .ab { width: 56px; height: 56px; border-radius: 50%; display: grid; place-items: center; font-size: 12px; text-align: center; line-height: 1.1; color: #fff; background: radial-gradient(circle at 50% 35%, rgba(70,84,150,.9), rgba(16,20,48,.92)); border: 2px solid rgba(255,255,255,.22); position: relative; opacity: .55; }
+  .ab.ready { opacity: 1; border-color: var(--c, #ffc864); box-shadow: 0 0 14px 2px var(--c, #ffc864); }
+  .ab.cd::after { content: ""; position: absolute; inset: -2px; border-radius: 50%; background: conic-gradient(rgba(0,0,0,.6) calc(var(--p) * 1turn), transparent 0); }
+  .ab.lock { opacity: .35; filter: grayscale(1); }
+  #goldbar { height: 44px; display: flex; align-items: center; justify-content: center; font-size: 18px; background: #12183a; border-block: 1px solid rgba(255,255,255,.12); }
+  #panel { padding: 8px; display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+  #panel button { height: 44px; border-radius: 10px; border: 1px solid rgba(255,255,255,.2); background: #1c2556; color: #fff; font: inherit; font-size: 13px; }
+  #panel button.on { background: #2d7a5a; }
+  #stat { padding: 6px 10px; font: 12px ui-monospace, monospace; white-space: pre; color: #9fb0ff; }
+</style>
+</head>
+<body>
+<div id="app">
+  <div id="battle" data-testid="battle">
+    <div id="fl" data-testid="floor-label">Floor 1</div>
+    <div id="tap" data-testid="tap-area"></div>
+    <div id="abil">
+      <div class="ab" id="ab-overdrive" data-testid="ability-overdrive">Overdrive</div>
+      <div class="ab" id="ab-goldRush" data-testid="ability-goldRush">Gold Rush</div>
+      <div class="ab" id="ab-skyfall" data-testid="ability-skyfall">Skyfall</div>
+    </div>
+  </div>
+  <div id="goldbar" data-testid="gold">0</div>
+  <div id="panel">
+    <button data-act="f5">Floor 5</button><button data-act="f10">Floor 10 (Keeper)</button><button data-act="f50">Floor 50</button>
+    <button data-act="band">Band jump</button><button data-act="gk">Guardian kill</button><button data-act="crew">All crew</button>
+    <button data-act="auto" id="b-auto">Auto-tap</button><button data-act="play" id="b-play">Auto-buy</button><button data-act="rate">Reset</button>
+    <button data-act="lose">Lose context</button><button data-act="restore">Restore context</button><button data-act="crit">Force crit</button>
+  </div>
+  <div id="stat"></div>
+</div>
+<script type="module" src="/src/battle/lab.ts"></script>
+</body>
+</html>

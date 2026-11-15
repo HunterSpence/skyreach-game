@@ -1,0 +1,31 @@
+{
+  "name": "idle-climber",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:lan": "vite --host",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "test": "node --import tsx --test \"tests/unit/*.test.ts\"",
+    "test:unit": "npm test",
+    "sim": "tsx sim/run.ts",
+    "test:e2e": "playwright test",
+    "test:faults": "tsx scripts/planted-fault.ts",
+    "icon": "node scripts/make-icon.mjs",
+    "playtest": "node scripts/playtest.mjs",
+    "test:playtest": "node --test \"tests/playtest/*.test.mjs\"",
+    "vqa": "node scripts/vqa.mjs",
+    "vqa:diff": "node scripts/vqa-diff.mjs"
+  },
+  "dependencies": {
+    "phaser": "^4.2.1"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.64.1",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.7"
+  }
+}

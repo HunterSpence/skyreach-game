@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>vqa planted faults</title>
+<style>
+  body { margin: 0; font: 16px/1.4 system-ui, sans-serif; background: #10141c; color: #f2f4f8; padding: 24px 16px; }
+  .card { position: relative; background: #1c2230; border-radius: 10px; padding: 16px; margin-bottom: 16px; min-height: 48px; }
+  /* 1. OVERLAP: the badge is pulled up over the title */
+  .badge { position: absolute; left: 24px; top: 14px; background: #c0392b; color: #fff; padding: 2px 8px; border-radius: 6px; }
+  /* 2. CLIPPED: a fixed-width label that hides its overflow with no ellipsis */
+  .clip { width: 90px; white-space: nowrap; overflow: hidden; background: #2a3346; }
+  /* 4. HIDDEN expected element */
+  .gone { display: none; }
+  button { min-width: 48px; min-height: 48px; background: #3b82f6; color: #fff; border: 0; border-radius: 8px; font-size: 16px; }
+</style>
+</head>
+<body>
+  <div class="card"><span data-testid="planted-title">Ropewright upgrades</span><span class="badge" data-testid="planted-overlap">NEW x10</span></div>
+  <div class="card"><div class="clip" data-testid="planted-clip">Climber Brann Ropewright, level 120</div></div>
+  <!-- 3. MISSING ASSET: this file does not exist -->
+  <div class="card"><img data-testid="planted-img" src="/__vqa__/does-not-exist.png" width="48" height="48" alt="icon"></div>
+  <div class="card gone"><span data-testid="planted-hidden">Abilities</span></div>
+  <div class="card"><button type="button" data-testid="planted-ok">Fine</button></div>
+</body>
+</html>

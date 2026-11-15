@@ -1,0 +1,170 @@
+/* The floor-cleared banner (floor-clear.ts): upper-middle of the battle area, never over the bottom-right Guard button.
+   Sized like the title (legible on a phone, bigger on a widescreen). Motion is transform / opacity only; no backdrop-filter. */
+.sky-fc *, .sky-fc *::before, .sky-fc *::after { box-sizing: border-box; margin: 0; }
+.sky-fc {
+  --sf-w: min(92%, 440px);
+  position: absolute; left: 0; right: 0; top: calc(var(--safe-top, env(safe-area-inset-top, 0px)) + clamp(54px, 12%, 150px)); z-index: 15; /* N1/N3: under .overlays (20: class picker, pick cards, welcome) and the Atlas (25); over the battle HUD and the drawer (8) */
+  display: flex; flex-direction: column; align-items: center; gap: clamp(6px, 1.2vh, 12px); pointer-events: none; contain: layout style;
+  font-family: var(--st-text, system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif); color: #f2f6ff;
+  animation: sf-in 0.3s cubic-bezier(0.2, 0.9, 0.25, 1.2) both, sf-out 0.28s ease-in var(--sf-out, 820ms) forwards;
+}
+.sky-fc::before { /* a burst of light behind the title: transform + opacity */
+  content: ''; position: absolute; left: 50%; top: -30px; width: min(130%, 720px); aspect-ratio: 2.4; margin-left: calc(min(130%, 720px) / -2);
+  background: radial-gradient(closest-side, rgba(170, 220, 255, 0.5), rgba(170, 220, 255, 0) 70%); z-index: -1; animation: sf-burst 0.9s ease-out both;
+}
+.sky-fc.sf-mini::before { background: radial-gradient(closest-side, rgba(255, 190, 90, 0.55), rgba(255, 190, 90, 0) 70%); }
+.sky-fc.sf-boss::before { background: radial-gradient(closest-side, rgba(255, 205, 90, 0.75), rgba(255, 160, 40, 0) 70%); width: min(150%, 900px); margin-left: calc(min(150%, 900px) / -2); }
+
+.sky-fc .sf-title {
+  font: 900 clamp(26px, min(7.6vw, 5.4vh), 70px)/1.05 var(--st-display, ui-rounded, 'SF Pro Rounded', 'Avenir Next', 'Segoe UI Black', system-ui, sans-serif);
+  letter-spacing: 0.06em; text-align: center; text-transform: uppercase; white-space: nowrap; padding-inline: 0.06em;
+  background: linear-gradient(180deg, #ffffff 0%, #dff2ff 45%, #9fd3ff 100%); -webkit-background-clip: text; background-clip: text; color: transparent; -webkit-text-fill-color: transparent;
+  filter: drop-shadow(0 0 0.18em rgba(120, 190, 255, 0.65)) drop-shadow(0 0.06em 0.05em rgba(0, 0, 0, 0.7));
+  animation: sf-title-in 0.42s cubic-bezier(0.2, 0.9, 0.2, 1.25) both;
+}
+.sky-fc.sf-mini .sf-title { background-image: linear-gradient(180deg, #fff 0%, #ffe3a6 50%, #ffb23c 100%); filter: drop-shadow(0 0 0.18em rgba(255, 170, 60, 0.7)) drop-shadow(0 0.06em 0.05em rgba(0, 0, 0, 0.7)); }
+.sky-fc.sf-boss .sf-title { font-size: clamp(30px, min(8.6vw, 6.6vh), 88px); background-image: linear-gradient(180deg, #fff7d4 0%, #ffd45a 46%, #f08a1c 100%); filter: drop-shadow(0 0 0.2em rgba(255, 170, 40, 0.85)) drop-shadow(0 0.06em 0.05em rgba(0, 0, 0, 0.75)); }
+.sky-fc .sf-a, .sky-fc .sf-b { display: block; }
+.sky-fc .sf-sep { display: none; }
+.sky-fc .sf-b { margin-top: 0.12em; font-size: 0.55em; letter-spacing: 0.34em; }
+
+.sky-fc .sf-gold {
+  display: flex; align-items: center; gap: 0.4em; font: 900 clamp(26px, min(7vw, 5vh), 62px)/1 var(--st-display, ui-rounded, 'Avenir Next', 'Segoe UI Black', system-ui, sans-serif);
+  font-variant-numeric: tabular-nums; color: #ffd45a; text-shadow: 0 0 14px rgba(255, 190, 60, 0.7), 0 2px 2px rgba(0, 0, 0, 0.7);
+  animation: sf-pop 0.34s cubic-bezier(0.2, 0.9, 0.25, 1.3) 0.1s both;
+}
+.sky-fc.sf-boss .sf-gold { font-size: clamp(30px, min(8.2vw, 6vh), 74px); }
+.sky-fc .sf-coin { flex: none; width: 0.82em; height: 0.82em; border-radius: 50%; background: radial-gradient(circle at 34% 30%, #fff6c8 0 18%, #ffd45a 45%, #e08a12 100%); box-shadow: inset 0 0 0 0.07em #b9690a, inset 0 0 0 0.13em rgba(255, 240, 170, 0.7), 0 0 10px rgba(255, 190, 60, 0.8); }
+.sky-fc .sf-bounty { font: 800 clamp(14px, min(3.9vw, 2.6vh), 24px)/1.2 var(--st-text, system-ui, sans-serif); letter-spacing: 0.08em; color: #ffe9a6; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85); font-variant-numeric: tabular-nums; animation: sf-pop 0.34s cubic-bezier(0.2, 0.9, 0.25, 1.3) 0.18s both; }
+.sky-fc .sf-grid {
+  width: var(--sf-w); display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 1px; margin-top: 2px; border-radius: 16px; overflow: hidden;
+  background: rgba(255, 255, 255, 0.12); box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.16);
+}
+.sky-fc.sf-boss .sf-grid { box-shadow: 0 8px 26px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 205, 90, 0.7), 0 0 22px rgba(255, 170, 40, 0.35); }
+.sky-fc .sf-stat { display: flex; flex-direction: column; align-items: center; gap: 3px; padding: clamp(8px, 1.3vh, 14px) 6px; background: linear-gradient(180deg, rgba(14, 22, 48, 0.9), rgba(6, 10, 26, 0.9)); animation: sf-pop 0.3s ease-out both; }
+.sky-fc .sf-stat:nth-child(1) { animation-delay: 0.14s; } .sky-fc .sf-stat:nth-child(2) { animation-delay: 0.19s; } .sky-fc .sf-stat:nth-child(3) { animation-delay: 0.24s; }
+.sky-fc .sf-stat:nth-child(4) { animation-delay: 0.29s; } .sky-fc .sf-stat:nth-child(5) { animation-delay: 0.34s; } .sky-fc .sf-stat:nth-child(6) { animation-delay: 0.39s; }
+.sky-fc .sf-val { font: 800 clamp(16px, min(4.6vw, 3vh), 28px)/1.1 var(--st-text, system-ui, sans-serif); font-variant-numeric: tabular-nums; color: #fff; }
+.sky-fc .sf-lab { font: 700 12px/1.1 var(--st-text, system-ui, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: #9fb3dc; }
+
+@media (min-width: 900px) {
+  .sky-fc { --sf-w: clamp(440px, 30vw, 720px); }
+  .sky-fc .sf-lab { font-size: clamp(13px, 0.85vw, 17px); }
+}
+
+/* Reduce motion: no count-up (the script paints the final numbers), no pop, a plain fade */
+.sky-fc.sf-rm { animation: sf-fade-in 0.15s ease-out both, sf-fade-out 0.28s ease-in var(--sf-out, 820ms) forwards; }
+.sky-fc.sf-rm::before, .sky-fc.sf-rm .sf-title, .sky-fc.sf-rm .sf-gold, .sky-fc.sf-rm .sf-bounty, .sky-fc.sf-rm .sf-stat { animation: none; }
+.sky-fc.sf-rm::before { opacity: 0.6; }
+
+@keyframes sf-in { from { opacity: 0; transform: translate3d(0, -12px, 0) scale(0.88); } }
+@keyframes sf-out { to { opacity: 0; transform: translate3d(0, -8px, 0) scale(1.02); } }
+@keyframes sf-fade-in { from { opacity: 0; } }
+@keyframes sf-fade-out { to { opacity: 0; } }
+@keyframes sf-title-in { from { transform: scale(1.25); opacity: 0; } 60% { opacity: 1; } }
+@keyframes sf-pop { from { opacity: 0; transform: translate3d(0, 8px, 0) scale(0.94); } }
+@keyframes sf-burst { from { opacity: 0.9; transform: scale(0.5); } to { opacity: 0.25; transform: scale(1.1); } }
+
+/* ---------- BREAK (order 109): the break card. Stays until NEXT FLOOR; the fight dims behind it. ---------- */
+.sf-dim {
+  position: absolute; inset: 0; z-index: 14; pointer-events: none;
+  background: radial-gradient(120% 90% at 50% 40%, rgba(6, 12, 32, 0.42), rgba(3, 6, 18, 0.8));
+  animation: sf-fade-in 0.35s ease-out both;
+}
+.sky-fc.sf-break { /* a framed panel: the fight behind it is dimmed, never read through it */
+  --sf-w: 100%; left: 0; right: 0; margin-inline: auto; width: min(94%, 480px); padding: clamp(12px, 1.8vh, 22px) clamp(12px, 1.6vw, 26px) clamp(10px, 1.4vh, 18px);
+  top: calc(var(--safe-top, env(safe-area-inset-top, 0px)) + clamp(40px, 9%, 130px)); border-radius: 24px;
+  background: linear-gradient(180deg, rgb(22, 34, 74) 0%, rgb(9, 14, 34) 62%, rgb(6, 9, 24) 100%); /* D09: opaque: the fight's banners and combo text never ghost through */
+  box-shadow: inset 0 1px 0 rgba(200, 225, 255, 0.28), 0 0 0 1px rgba(150, 195, 255, 0.28), 0 0 0 4px rgba(10, 16, 36, 0.55), 0 22px 60px rgba(0, 0, 0, 0.65);
+  animation: sf-in 0.3s cubic-bezier(0.2, 0.9, 0.25, 1.2) both;
+}
+.sky-fc.sf-break.sf-mini { box-shadow: inset 0 1px 0 rgba(255, 225, 170, 0.3), 0 0 0 1px rgba(255, 180, 80, 0.45), 0 0 0 4px rgba(10, 16, 36, 0.55), 0 22px 60px rgba(0, 0, 0, 0.65); }
+.sky-fc.sf-break.sf-boss { box-shadow: inset 0 1px 0 rgba(255, 235, 170, 0.35), 0 0 0 1px rgba(255, 205, 90, 0.75), 0 0 0 4px rgba(10, 16, 36, 0.55), 0 0 40px rgba(255, 170, 40, 0.3), 0 22px 60px rgba(0, 0, 0, 0.65); }
+.sky-fc.sf-break .sf-grid { box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.14); }
+.sky-fc.sf-break .sf-stat { background: linear-gradient(180deg, rgba(30, 44, 88, 0.85), rgba(14, 20, 46, 0.9)); }
+@media (min-width: 900px) { .sky-fc.sf-break { width: clamp(480px, 32vw, 780px); } }
+/* D32: desktop (drawer layout): the card sits over the cleared foes' half, clear of the party (scene cx ~21-51% of the width), their callouts
+   and the dock column; below the Skyhearts pill (the HUD grows with --dk) */
+html[data-layout='drawer'] .sky-fc.sf-break { left: 50%; right: 0; top: calc(var(--safe-top, 0px) + 112px * var(--dk, 1) + 12px); }
+@media (max-width: 899px) and (min-height: 761px) { /* a phone: below the HUD row, compact rows so it ends above the status strip */
+  .sky-fc.sf-break { top: calc(var(--safe-top, env(safe-area-inset-top, 0px)) + 98px); gap: 5px; }
+  .sky-fc.sf-break .sf-title { font-size: clamp(22px, 6.8vw, 32px); }
+  .sky-fc.sf-break .sf-gold { font-size: clamp(22px, 6.4vw, 30px); }
+  .sky-fc.sf-break .sf-bounty { font-size: 13px; }
+  .sky-fc.sf-break .sf-stat { padding: 6px 4px; gap: 1px; }
+  .sky-fc.sf-break .sf-val { font-size: 17px; }
+  .sky-fc.sf-break .sf-next { min-height: 50px; margin-top: 4px; font-size: 21px; }
+}
+.sky-fc.sf-break.sf-rm { animation: sf-fade-in 0.15s ease-out both; }
+.sky-fc .sf-next {
+  pointer-events: auto; position: relative; margin-top: clamp(8px, 1.6vh, 16px); min-width: min(78%, 340px); min-height: 56px;
+  display: inline-flex; align-items: center; justify-content: center; gap: 0.5em; padding: 0.7em 1.6em; border: 0; border-radius: 999px; cursor: pointer;
+  font: 900 clamp(19px, min(5.2vw, 3.4vh), 30px)/1 var(--st-display, ui-rounded, 'SF Pro Rounded', 'Avenir Next', 'Segoe UI Black', system-ui, sans-serif);
+  letter-spacing: 0.12em; color: #2a1600; text-shadow: 0 1px 0 rgba(255, 245, 210, 0.7);
+  background: linear-gradient(180deg, #fff3b8 0%, #ffd45a 42%, #f29a1c 100%);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.75), inset 0 -4px 0 rgba(150, 70, 0, 0.45), 0 0 0 2px rgba(255, 220, 140, 0.55), 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 34px rgba(255, 180, 50, 0.45);
+  transition: transform 0.12s ease, filter 0.12s ease, opacity 0.2s ease; -webkit-tap-highlight-color: transparent; touch-action: manipulation;
+  animation: sf-pop 0.34s cubic-bezier(0.2, 0.9, 0.25, 1.3) 0.42s both, sf-glow 1.8s ease-in-out 0.9s infinite;
+}
+.sky-fc .sf-next:disabled { cursor: default; filter: saturate(0.6) brightness(0.85); }
+.sky-fc .sf-next:not(:disabled):hover { transform: translateY(-1px) scale(1.03); filter: brightness(1.06); }
+.sky-fc .sf-next:not(:disabled):active { transform: translateY(1px) scale(0.98); }
+.sky-fc .sf-next:focus-visible { outline: 3px solid #bfe3ff; outline-offset: 3px; }
+.sky-fc .sf-next-i { /* a play chevron */
+  width: 0; height: 0; border-style: solid; border-width: 0.42em 0 0.42em 0.62em; border-color: transparent transparent transparent currentColor; margin-right: -0.2em;
+}
+.sky-fc .sf-hint {
+  display: flex; align-items: center; gap: 0.9em; font: 700 clamp(12px, min(3.3vw, 1.9vh), 15px)/1.2 var(--st-text, system-ui, sans-serif);
+  letter-spacing: 0.06em; color: #b9c8ea; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9); animation: sf-fade-in 0.3s ease-out 0.6s both;
+}
+.sky-fc .sf-keys { display: none; }
+.sky-fc .sf-keys kbd {
+  display: inline-block; min-width: 1.7em; padding: 0.12em 0.45em; border-radius: 6px; font: 800 1em/1.2 var(--st-text, system-ui, sans-serif); text-align: center;
+  color: #eaf2ff; background: rgba(20, 30, 60, 0.85); box-shadow: inset 0 -2px 0 rgba(0, 0, 0, 0.45), 0 0 0 1px rgba(255, 255, 255, 0.22);
+}
+.sky-fc .sf-auto { font-variant-numeric: tabular-nums; opacity: 0.9; }
+@media (hover: hover) and (pointer: fine) { .sky-fc .sf-keys { display: inline; } }
+@media (max-height: 760px) and (max-width: 899px) { /* a short phone battle area: tighter rows so the button stays inside the fight */
+  .sky-fc.sf-break { gap: 4px; top: calc(var(--safe-top, env(safe-area-inset-top, 0px)) + 28px); }
+  .sky-fc.sf-break .sf-stat { padding: 5px 4px; }
+}
+.sky-fc.sf-rm .sf-next, .sky-fc.sf-rm .sf-hint, .sf-dim:has(+ .sf-rm) { animation: none; }
+@keyframes sf-glow {
+  0%, 100% { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.75), inset 0 -4px 0 rgba(150, 70, 0, 0.45), 0 0 0 2px rgba(255, 220, 140, 0.55), 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 26px rgba(255, 180, 50, 0.35); }
+  50% { box-shadow: inset 0 2px 0 rgba(255, 255, 255, 0.75), inset 0 -4px 0 rgba(150, 70, 0, 0.45), 0 0 0 3px rgba(255, 230, 160, 0.8), 0 10px 28px rgba(0, 0, 0, 0.55), 0 0 46px rgba(255, 190, 60, 0.7); }
+}
+
+/* ---------- BREAK (order 127): the CAMP card (boot, until FIGHT). A warm frame, a small CSS campfire, links to prepare. ---------- */
+.sky-fc.sf-camp { box-shadow: inset 0 1px 0 rgba(255, 220, 170, 0.3), 0 0 0 1px rgba(255, 170, 90, 0.42), 0 0 0 4px rgba(10, 16, 36, 0.55), 0 0 60px rgba(255, 140, 40, 0.18), 0 22px 60px rgba(0, 0, 0, 0.65); }
+.sky-fc.sf-camp::before { background: radial-gradient(closest-side, rgba(255, 160, 70, 0.4), rgba(255, 160, 70, 0) 70%); top: -10px; }
+.sky-fc .sf-eyebrow { font: 800 13px/1 var(--st-text, system-ui, sans-serif); letter-spacing: 0.32em; text-transform: uppercase; color: #ffc27a; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.8); }
+.sky-fc .sf-stage { font: 700 clamp(14px, min(3.8vw, 2.2vh), 20px)/1.2 var(--st-text, system-ui, sans-serif); letter-spacing: 0.06em; color: #cfe0ff; text-shadow: 0 1px 2px rgba(0, 0, 0, 0.85); }
+.sky-fc .sf-away { font: 700 clamp(13px, min(3.5vw, 2vh), 17px)/1.3 var(--st-text, system-ui, sans-serif); color: #b9c8ea; text-align: center; padding: 6px 12px; border-radius: 12px; background: rgba(255, 255, 255, 0.06); box-shadow: 0 0 0 1px rgba(255, 255, 255, 0.1); }
+.sky-fc .sf-away-v { color: #ffd45a; font-weight: 800; font-variant-numeric: tabular-nums; }
+.sky-fc .sf-links { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-top: 2px; }
+.sky-fc .sf-link {
+  pointer-events: auto; min-height: 36px; padding: 0 16px; border: 0; border-radius: 999px; cursor: pointer; touch-action: manipulation;
+  font: 800 13px/1 var(--st-text, system-ui, sans-serif); letter-spacing: 0.1em; text-transform: uppercase; color: #dbe8ff;
+  background: rgba(120, 160, 255, 0.12); box-shadow: inset 0 0 0 1px rgba(170, 200, 255, 0.3); transition: background 0.15s ease;
+}
+.sky-fc .sf-link:hover { background: rgba(120, 160, 255, 0.24); }
+.sky-fc .sf-link:focus-visible { outline: 3px solid #bfe3ff; outline-offset: 2px; }
+.sky-fc .sf-fire { position: relative; width: 46px; height: 40px; margin-bottom: -2px; }
+.sky-fc .sf-logs::before, .sky-fc .sf-logs::after {
+  content: ''; position: absolute; bottom: 2px; left: 6px; width: 34px; height: 7px; border-radius: 4px; background: linear-gradient(180deg, #8a5a34, #4e2f18);
+  box-shadow: inset 0 -1px 0 rgba(0, 0, 0, 0.4);
+}
+.sky-fc .sf-logs::before { transform: rotate(16deg); } .sky-fc .sf-logs::after { transform: rotate(-16deg); }
+.sky-fc .sf-fl {
+  position: absolute; bottom: 6px; left: 50%; border-radius: 50% 50% 50% 50% / 62% 62% 38% 38%; transform-origin: 50% 100%;
+  background: radial-gradient(ellipse at 50% 75%, #fff6c8 0 18%, #ffd45a 38%, #ff8a1c 70%, rgba(255, 90, 20, 0) 100%);
+  filter: drop-shadow(0 0 6px rgba(255, 150, 40, 0.8)); animation: sf-flick 0.9s ease-in-out infinite alternate;
+}
+.sky-fc .sf-fl1 { width: 22px; height: 32px; margin-left: -11px; }
+.sky-fc .sf-fl2 { width: 14px; height: 22px; margin-left: -17px; animation-duration: 0.7s; animation-delay: -0.3s; opacity: 0.9; }
+.sky-fc .sf-fl3 { width: 14px; height: 20px; margin-left: 3px; animation-duration: 0.8s; animation-delay: -0.5s; opacity: 0.85; }
+.sky-fc.sf-rm .sf-fl { animation: none; }
+/* N1/N3: while a choice (class, partner, pet) or the welcome is up, the camp / break card steps aside; it returns when that closes */
+.sf-held .sky-fc.sf-break, .sf-held .sf-dim { visibility: hidden; }
+@keyframes sf-flick { from { transform: scale(1, 1) skewX(-3deg); } to { transform: scale(0.92, 1.1) skewX(4deg); } }
+@media (max-width: 899px) and (min-height: 761px) { .sky-fc.sf-camp .sf-fire { transform: scale(0.85); margin-block: -3px -5px; } }

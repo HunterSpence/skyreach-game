@@ -1,0 +1,2252 @@
+{
+  "v": 1,
+  "sprites": {
+    "climber": {
+      "file": "sprites/climber.webp",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.948
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#c4f4ee",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "climber-breaker": {
+      "file": "sprites/climber-breaker.webp",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.948
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffd9c8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "climber-captain": {
+      "file": "sprites/climber-captain.webp",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.948
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff0c4",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "climber-seeker": {
+      "file": "sprites/climber-seeker.webp",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.948
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ccf7e4",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "climber-stormcaller": {
+      "file": "sprites/climber-stormcaller.webp",
+      "w": 192,
+      "h": 192,
+      "anchor": [
+        0.5,
+        0.948
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e2dbff",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "crew1": {
+      "file": "sprites/crew1.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffd5b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "crew2": {
+      "file": "sprites/crew2.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6f5b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "crew3": {
+      "file": "sprites/crew3.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff0b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "crew4": {
+      "file": "sprites/crew4.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e6ceff",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "crew5": {
+      "file": "sprites/crew5.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#c8d8ff",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "dragon-drake": {
+      "file": "sprites/dragon-drake.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.896
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "dragon-egg": {
+      "file": "sprites/dragon-egg.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "dragon-hatchling": {
+      "file": "sprites/dragon-hatchling.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.958
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "dragon-sky": {
+      "file": "sprites/dragon-sky.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "guardian-01": {
+      "file": "sprites/guardian-01.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "guardian-02": {
+      "file": "sprites/guardian-02.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "guardian-03": {
+      "file": "sprites/guardian-03.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "guardian-04": {
+      "file": "sprites/guardian-04.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "guardian-05": {
+      "file": "sprites/guardian-05.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.891
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "guardian-06": {
+      "file": "sprites/guardian-06.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "guardian-07": {
+      "file": "sprites/guardian-07.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "guardian-08": {
+      "file": "sprites/guardian-08.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.915
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "guardian-09": {
+      "file": "sprites/guardian-09.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "guardian-10": {
+      "file": "sprites/guardian-10.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.96
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "guardian-11": {
+      "file": "sprites/guardian-11.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "guardian-12": {
+      "file": "sprites/guardian-12.webp",
+      "w": 448,
+      "h": 448,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "sentinel-aurora-1": {
+      "file": "sprites/sentinel-aurora-1.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.764
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "sentinel-aurora-2": {
+      "file": "sprites/sentinel-aurora-2.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "sentinel-cloud-1": {
+      "file": "sprites/sentinel-cloud-1.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.934
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "sentinel-cloud-2": {
+      "file": "sprites/sentinel-cloud-2.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.958
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "sentinel-meadow-1": {
+      "file": "sprites/sentinel-meadow-1.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "sentinel-meadow-2": {
+      "file": "sprites/sentinel-meadow-2.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.958
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "sentinel-orbit-1": {
+      "file": "sprites/sentinel-orbit-1.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.854
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "sentinel-orbit-2": {
+      "file": "sprites/sentinel-orbit-2.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.792
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "sentinel-star-1": {
+      "file": "sprites/sentinel-star-1.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "sentinel-star-2": {
+      "file": "sprites/sentinel-star-2.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.948
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "sentinel-storm-1": {
+      "file": "sprites/sentinel-storm-1.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "sentinel-storm-2": {
+      "file": "sprites/sentinel-storm-2.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "minion-meadow-1": {
+      "file": "sprites/minion-meadow-1.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "minion-meadow-2": {
+      "file": "sprites/minion-meadow-2.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "minion-meadow-3": {
+      "file": "sprites/minion-meadow-3.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "minion-meadow-4": {
+      "file": "sprites/minion-meadow-4.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "minion-cloud-1": {
+      "file": "sprites/minion-cloud-1.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "minion-cloud-2": {
+      "file": "sprites/minion-cloud-2.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "minion-cloud-3": {
+      "file": "sprites/minion-cloud-3.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "minion-cloud-4": {
+      "file": "sprites/minion-cloud-4.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "minion-storm-1": {
+      "file": "sprites/minion-storm-1.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "minion-storm-2": {
+      "file": "sprites/minion-storm-2.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "minion-storm-3": {
+      "file": "sprites/minion-storm-3.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "minion-storm-4": {
+      "file": "sprites/minion-storm-4.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "minion-aurora-1": {
+      "file": "sprites/minion-aurora-1.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "minion-aurora-2": {
+      "file": "sprites/minion-aurora-2.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "minion-aurora-3": {
+      "file": "sprites/minion-aurora-3.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "minion-aurora-4": {
+      "file": "sprites/minion-aurora-4.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.795
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "minion-orbit-1": {
+      "file": "sprites/minion-orbit-1.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "minion-orbit-2": {
+      "file": "sprites/minion-orbit-2.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "minion-orbit-3": {
+      "file": "sprites/minion-orbit-3.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "minion-orbit-4": {
+      "file": "sprites/minion-orbit-4.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "minion-star-1": {
+      "file": "sprites/minion-star-1.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "minion-star-2": {
+      "file": "sprites/minion-star-2.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "minion-star-3": {
+      "file": "sprites/minion-star-3.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "minion-star-4": {
+      "file": "sprites/minion-star-4.webp",
+      "w": 352,
+      "h": 352,
+      "anchor": [
+        0.5,
+        0.949
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "elite-meadow": {
+      "file": "sprites/elite-meadow.webp",
+      "w": 480,
+      "h": 480,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e4ffd0"
+    },
+    "elite-cloud": {
+      "file": "sprites/elite-cloud.webp",
+      "w": 480,
+      "h": 480,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff1cc"
+    },
+    "elite-storm": {
+      "file": "sprites/elite-storm.webp",
+      "w": 480,
+      "h": 480,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6dcff"
+    },
+    "elite-aurora": {
+      "file": "sprites/elite-aurora.webp",
+      "w": 480,
+      "h": 480,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d4ffec"
+    },
+    "elite-orbit": {
+      "file": "sprites/elite-orbit.webp",
+      "w": 480,
+      "h": 480,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe8c2"
+    },
+    "elite-star": {
+      "file": "sprites/elite-star.webp",
+      "w": 480,
+      "h": 480,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ecdcff"
+    },
+    "pet-stormhawk-0": {
+      "file": "sprites/pet-stormhawk-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-emberfox-0": {
+      "file": "sprites/pet-emberfox-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-frostlynx-0": {
+      "file": "sprites/pet-frostlynx-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-moonowl-0": {
+      "file": "sprites/pet-moonowl-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-ironboar-0": {
+      "file": "sprites/pet-ironboar-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-whalecalf-0": {
+      "file": "sprites/pet-whalecalf-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-cliffgoat-0": {
+      "file": "sprites/pet-cliffgoat-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-mistwolf-0": {
+      "file": "sprites/pet-mistwolf-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-thunderram-0": {
+      "file": "sprites/pet-thunderram-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-glasswing-0": {
+      "file": "sprites/pet-glasswing-0.webp",
+      "w": 640,
+      "h": 640,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "ally-sela": {
+      "file": "sprites/ally-sela.webp",
+      "w": 768,
+      "h": 768,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#cdf5f0",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-nix": {
+      "file": "sprites/ally-nix.webp",
+      "w": 768,
+      "h": 768,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e2d4ff",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-hale": {
+      "file": "sprites/ally-hale.webp",
+      "w": 768,
+      "h": 768,
+      "anchor": [
+        0.5,
+        0.947
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d0e0f4",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-dagny": {
+      "file": "sprites/ally-dagny.webp",
+      "w": 768,
+      "h": 768,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffd5b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-sorrel": {
+      "file": "sprites/ally-sorrel.webp",
+      "w": 768,
+      "h": 768,
+      "anchor": [
+        0.5,
+        0.951
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d8e8f8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-brann": {
+      "file": "sprites/crew1.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffd5b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-wren": {
+      "file": "sprites/crew2.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#d6f5b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-lumen": {
+      "file": "sprites/crew3.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#fff0b8",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-kesh": {
+      "file": "sprites/crew4.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#e6ceff",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "ally-astra": {
+      "file": "sprites/crew5.webp",
+      "w": 160,
+      "h": 160,
+      "anchor": [
+        0.5,
+        0.95
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#c8d8ff",
+      "frames": {
+        "count": 3,
+        "anims": {
+          "idle": {
+            "from": 0,
+            "to": 0,
+            "fps": 6,
+            "loop": true
+          },
+          "attack": {
+            "from": 1,
+            "to": 1,
+            "fps": 6,
+            "loop": false
+          },
+          "hit": {
+            "from": 2,
+            "to": 2,
+            "fps": 6,
+            "loop": false
+          }
+        }
+      }
+    },
+    "pet-vesper-0": {
+      "file": "sprites/dragon-hatchling.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.958
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-vesper-1": {
+      "file": "sprites/dragon-drake.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.896
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    },
+    "pet-vesper-2": {
+      "file": "sprites/dragon-sky.webp",
+      "w": 288,
+      "h": 288,
+      "anchor": [
+        0.5,
+        0.92
+      ],
+      "scale": 0.5,
+      "stance": "ground",
+      "flash": "#ffe6c2"
+    }
+  },
+  "backgrounds": {
+    "aurora": {
+      "layers": [
+        {
+          "file": "backgrounds/aurora-far.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.1
+        },
+        {
+          "file": "backgrounds/aurora-mid.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.4
+        },
+        {
+          "file": "backgrounds/aurora-near.webp",
+          "w": 1024,
+          "h": 512,
+          "parallax": 1.0,
+          "groundY": 0.584
+        }
+      ]
+    },
+    "cloud": {
+      "layers": [
+        {
+          "file": "backgrounds/cloud-far.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.1
+        },
+        {
+          "file": "backgrounds/cloud-mid.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.4
+        },
+        {
+          "file": "backgrounds/cloud-near.webp",
+          "w": 1024,
+          "h": 512,
+          "parallax": 1.0,
+          "groundY": 0.59
+        }
+      ]
+    },
+    "meadow": {
+      "layers": [
+        {
+          "file": "backgrounds/meadow-far.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.1
+        },
+        {
+          "file": "backgrounds/meadow-mid.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.4
+        },
+        {
+          "file": "backgrounds/meadow-near.webp",
+          "w": 1024,
+          "h": 512,
+          "parallax": 1.0,
+          "groundY": 0.637
+        }
+      ]
+    },
+    "orbit": {
+      "layers": [
+        {
+          "file": "backgrounds/orbit-far.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.1
+        },
+        {
+          "file": "backgrounds/orbit-mid.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.4
+        },
+        {
+          "file": "backgrounds/orbit-near.webp",
+          "w": 1024,
+          "h": 512,
+          "parallax": 1.0,
+          "groundY": 0.606
+        }
+      ]
+    },
+    "star": {
+      "layers": [
+        {
+          "file": "backgrounds/star-far.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.1
+        },
+        {
+          "file": "backgrounds/star-mid.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.4
+        },
+        {
+          "file": "backgrounds/star-near.webp",
+          "w": 1024,
+          "h": 512,
+          "parallax": 1.0,
+          "groundY": 0.569
+        }
+      ]
+    },
+    "storm": {
+      "layers": [
+        {
+          "file": "backgrounds/storm-far.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.1
+        },
+        {
+          "file": "backgrounds/storm-mid.webp",
+          "w": 1024,
+          "h": 1024,
+          "parallax": 0.4
+        },
+        {
+          "file": "backgrounds/storm-near.webp",
+          "w": 1024,
+          "h": 512,
+          "parallax": 1.0,
+          "groundY": 0.514
+        }
+      ]
+    },
+    "title-keyart": {
+      "layers": [
+        {
+          "file": "backgrounds/title-keyart-wide.webp",
+          "w": 2560,
+          "h": 1440,
+          "parallax": 0
+        },
+        {
+          "file": "backgrounds/title-keyart-tall.webp",
+          "w": 1290,
+          "h": 2796,
+          "parallax": 0
+        }
+      ]
+    }
+  },
+  "icons": {
+    "ability-goldRush": {
+      "file": "icons/ability-goldRush.webp",
+      "w": 96,
+      "h": 96
+    },
+    "ability-overdrive": {
+      "file": "icons/ability-overdrive.webp",
+      "w": 96,
+      "h": 96
+    },
+    "ability-skyfall": {
+      "file": "icons/ability-skyfall.webp",
+      "w": 96,
+      "h": 96
+    },
+    "app": {
+      "file": "icons/app-512.png",
+      "w": 512,
+      "h": 512
+    },
+    "boon-brightCore": {
+      "file": "icons/boon-brightCore.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-downpour": {
+      "file": "icons/boon-downpour.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-goldVein": {
+      "file": "icons/boon-goldVein.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-heavyHand": {
+      "file": "icons/boon-heavyHand.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-keenEye": {
+      "file": "icons/boon-keenEye.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-luckyFind": {
+      "file": "icons/boon-luckyFind.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-quickHands": {
+      "file": "icons/boon-quickHands.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-rallyCry": {
+      "file": "icons/boon-rallyCry.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-stillAir": {
+      "file": "icons/boon-stillAir.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-stormCharge": {
+      "file": "icons/boon-stormCharge.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-tailwind": {
+      "file": "icons/boon-tailwind.webp",
+      "w": 96,
+      "h": 96
+    },
+    "boon-twinStrike": {
+      "file": "icons/boon-twinStrike.webp",
+      "w": 96,
+      "h": 96
+    },
+    "embers": {
+      "file": "icons/embers.webp",
+      "w": 96,
+      "h": 96
+    },
+    "gold": {
+      "file": "icons/gold.webp",
+      "w": 96,
+      "h": 96
+    },
+    "sparks": {
+      "file": "icons/sparks.webp",
+      "w": 96,
+      "h": 96
+    },
+    "summit-basecamp": {
+      "file": "icons/summit-basecamp.webp",
+      "w": 96,
+      "h": 96
+    },
+    "summit-longWatch": {
+      "file": "icons/summit-longWatch.webp",
+      "w": 96,
+      "h": 96
+    },
+    "summit-steadyHands": {
+      "file": "icons/summit-steadyHands.webp",
+      "w": 96,
+      "h": 96
+    },
+    "hud-calendar": {
+      "file": "icons/hud-calendar.webp",
+      "w": 128,
+      "h": 128
+    },
+    "hud-trophy": {
+      "file": "icons/hud-trophy.webp",
+      "w": 128,
+      "h": 128
+    },
+    "hud-gemCodex": {
+      "file": "icons/hud-gemCodex.webp",
+      "w": 128,
+      "h": 128
+    },
+    "hud-settings": {
+      "file": "icons/hud-settings.webp",
+      "w": 128,
+      "h": 128
+    },
+    "hud-focus": {
+      "file": "icons/hud-focus.webp",
+      "w": 128,
+      "h": 128
+    },
+    "aether": {
+      "file": "icons/aether.webp",
+      "w": 128,
+      "h": 128
+    },
+    "chest": {
+      "file": "icons/chest.webp",
+      "w": 192,
+      "h": 192
+    },
+    "chestKey": {
+      "file": "icons/chestKey.webp",
+      "w": 192,
+      "h": 192
+    },
+    "skyLantern": {
+      "file": "icons/skyLantern.webp",
+      "w": 192,
+      "h": 192
+    },
+    "starsteel": {
+      "file": "icons/starsteel.webp",
+      "w": 192,
+      "h": 192
+    },
+    "clanEmblem": {
+      "file": "icons/clanEmblem.webp",
+      "w": 192,
+      "h": 192
+    },
+    "siegeHorn": {
+      "file": "icons/siegeHorn.webp",
+      "w": 192,
+      "h": 192
+    },
+    "crown": {
+      "file": "icons/crown.webp",
+      "w": 192,
+      "h": 192
+    },
+    "badge-breaker": {
+      "file": "icons/badge-breaker.webp",
+      "w": 192,
+      "h": 192
+    },
+    "badge-captain": {
+      "file": "icons/badge-captain.webp",
+      "w": 192,
+      "h": 192
+    },
+    "badge-seeker": {
+      "file": "icons/badge-seeker.webp",
+      "w": 192,
+      "h": 192
+    },
+    "badge-stormcaller": {
+      "file": "icons/badge-stormcaller.webp",
+      "w": 192,
+      "h": 192
+    },
+    "medal-gold": {
+      "file": "icons/medal-gold.webp",
+      "w": 192,
+      "h": 192
+    },
+    "medal-silver": {
+      "file": "icons/medal-silver.webp",
+      "w": 192,
+      "h": 192
+    },
+    "medal-bronze": {
+      "file": "icons/medal-bronze.webp",
+      "w": 192,
+      "h": 192
+    },
+    "pet-stormhawk-0-portrait": {
+      "file": "icons/pet-stormhawk-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-emberfox-0-portrait": {
+      "file": "icons/pet-emberfox-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-frostlynx-0-portrait": {
+      "file": "icons/pet-frostlynx-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-moonowl-0-portrait": {
+      "file": "icons/pet-moonowl-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-ironboar-0-portrait": {
+      "file": "icons/pet-ironboar-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-whalecalf-0-portrait": {
+      "file": "icons/pet-whalecalf-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-cliffgoat-0-portrait": {
+      "file": "icons/pet-cliffgoat-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-mistwolf-0-portrait": {
+      "file": "icons/pet-mistwolf-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-thunderram-0-portrait": {
+      "file": "icons/pet-thunderram-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "pet-glasswing-0-portrait": {
+      "file": "icons/pet-glasswing-0-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "ally-sela-portrait": {
+      "file": "icons/ally-sela-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "ally-nix-portrait": {
+      "file": "icons/ally-nix-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "ally-hale-portrait": {
+      "file": "icons/ally-hale-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "ally-dagny-portrait": {
+      "file": "icons/ally-dagny-portrait.webp",
+      "w": 256,
+      "h": 256
+    },
+    "ally-sorrel-portrait": {
+      "file": "icons/ally-sorrel-portrait.webp",
+      "w": 256,
+      "h": 256
+    }
+  },
+  "music": {
+    "music-aurora": {
+      "file": "music/hybrid/music-aurora.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-cloud": {
+      "file": "music/hybrid/music-cloud.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-guardian": {
+      "file": "music/hybrid/music-guardian.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-meadow": {
+      "file": "music/hybrid/music-meadow.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-orbit": {
+      "file": "music/hybrid/music-orbit.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-star": {
+      "file": "music/hybrid/music-star.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-storm": {
+      "file": "music/hybrid/music-storm.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    },
+    "music-title": {
+      "file": "music/hybrid/music-title.m4a",
+      "loopStart": 0.0,
+      "loopEnd": 73.0,
+      "gain": 0.8
+    }
+  },
+  "musicStyles": {
+    "hybrid": {
+      "music-aurora": {
+        "file": "music/hybrid/music-aurora.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-cloud": {
+        "file": "music/hybrid/music-cloud.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-guardian": {
+        "file": "music/hybrid/music-guardian.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-meadow": {
+        "file": "music/hybrid/music-meadow.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-orbit": {
+        "file": "music/hybrid/music-orbit.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-star": {
+        "file": "music/hybrid/music-star.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-storm": {
+        "file": "music/hybrid/music-storm.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-title": {
+        "file": "music/hybrid/music-title.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      }
+    },
+    "synth": {
+      "music-aurora": {
+        "file": "music/synth/music-aurora.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-cloud": {
+        "file": "music/synth/music-cloud.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-guardian": {
+        "file": "music/synth/music-guardian.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-meadow": {
+        "file": "music/synth/music-meadow.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-orbit": {
+        "file": "music/synth/music-orbit.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-star": {
+        "file": "music/synth/music-star.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-storm": {
+        "file": "music/synth/music-storm.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-title": {
+        "file": "music/synth/music-title.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      }
+    },
+    "metal": {
+      "music-aurora": {
+        "file": "music/metal/music-aurora.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-cloud": {
+        "file": "music/metal/music-cloud.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-guardian": {
+        "file": "music/metal/music-guardian.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-meadow": {
+        "file": "music/metal/music-meadow.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-orbit": {
+        "file": "music/metal/music-orbit.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-star": {
+        "file": "music/metal/music-star.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-storm": {
+        "file": "music/metal/music-storm.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-title": {
+        "file": "music/metal/music-title.m4a",
+        "loopStart": 0.0,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      }
+    },
+    "classic": {
+      "music-aurora": {
+        "file": "music/classic/music-aurora.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-cloud": {
+        "file": "music/classic/music-cloud.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-guardian": {
+        "file": "music/classic/music-guardian.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-meadow": {
+        "file": "music/classic/music-meadow.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-orbit": {
+        "file": "music/classic/music-orbit.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-star": {
+        "file": "music/classic/music-star.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-storm": {
+        "file": "music/classic/music-storm.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      },
+      "music-title": {
+        "file": "music/classic/music-title.m4a",
+        "loopStart": 0.0213,
+        "loopEnd": 73.0,
+        "gain": 0.8
+      }
+    }
+  }
+}

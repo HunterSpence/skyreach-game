@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Skyreach identity lab</title>
+<style>
+  /* dev only: the Ranks / Chat / Arena panel sits where the app puts it (below a battle area of the app's --battle-h, above the tab bar) */
+  #lab { position: fixed; inset: 0; display: grid; grid-template-columns: minmax(0, 1fr); grid-template-rows: min(46dvh, calc(100dvh - 392px)) 44px minmax(0, 1fr) 64px; background: linear-gradient(180deg, #24407a, #0b1022 46%); }
+  .lab-chip { padding: 10px; }
+  .lab-panel { grid-row: 3; min-height: 0; display: flex; flex-direction: column; background: rgba(9, 14, 30, 0.96); border-top: 1px solid rgba(255, 255, 255, 0.1); }
+  .lab-panel.scroll { overflow-y: auto; }
+</style>
+</head>
+<body>
+<div id="lab"></div>
+<script type="module" src="/src/ui/identity-lab.ts"></script>
+</body>
+</html>

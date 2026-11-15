@@ -1,0 +1,5 @@
+{
+  "_doc": "Sprites whose lowest opaque pixel is NOT where they stand (a tail or feathers trailing below the feet). Value = [x0, x1]: the column span (0..1 of the frame width) that holds the feet; the feet row is the lowest opaque row inside it. Read by tools/assets/ground_all.py and tests/e2e/feet.ts. Measured 2026-11-14 (GROUND3).",
+  "minion-aurora-4": [0.0, 0.15],
+  "guardian-05": [0.3, 0.55]
+}

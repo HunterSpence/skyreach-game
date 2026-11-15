@@ -1,0 +1,246 @@
+/* v0.2 slice-atlas: the battle status strip (party HP, combo, Downed, hit vignette) and the Sky Atlas chart.
+   Compact type (13-14 px text, 18-20 px numbers). Motion: transforms and opacity only; .reduce-motion (style.css) and
+   prefers-reduced-motion stop every animation here. */
+.sk-strip, .sk-atlas, .sk-downed { --c-tempest: #7fd8ff; --c-hearthguard: #8ef0a0; --c-wyrmfire: #ff8a5c; --c-gilded: #ffd166; --c-all: #cdb8ff; }
+[data-route='tempest'] { --rc: var(--c-tempest); }
+[data-route='hearthguard'] { --rc: var(--c-hearthguard); }
+[data-route='wyrmfire'] { --rc: var(--c-wyrmfire); }
+[data-route='gilded'] { --rc: var(--c-gilded); }
+[data-route='all'] { --rc: var(--c-all); }
+
+/* ---------- battle status strip ---------- */
+.sk-strip { position: absolute; z-index: 4; left: 12px; right: 12px; top: 96px; pointer-events: none; display: grid; justify-items: center; gap: 4px; }
+.sk-strip-row { width: 100%; display: flex; align-items: center; gap: 8px; margin-bottom: -10px; }
+/* the 44 px Atlas button overhangs the HP pill by 10 px: message lines tuck under the pill, left of the button (375x667 has ~34 px above the abilities) */
+.sk-strip > :not(.sk-strip-row) { justify-self: start; max-width: calc(100% - 52px); }
+.sk-party {
+  flex: 0 1 62%; min-width: 0; display: flex; align-items: center; gap: 6px; padding: 4px 10px 4px 6px; border-radius: 99px;
+  background: rgba(8, 12, 28, 0.78); border: 1px solid rgba(255, 255, 255, 0.16); --hpc: #46e07e; /* HP green: no other bar uses it (Hunter 113) */
+}
+.sk-party[data-level='mid'] { --hpc: #ffc65c; }
+.sk-party[data-level='low'] { --hpc: #ff5a5f; border-color: rgba(255, 90, 95, 0.6); }
+.sk-heart { flex: none; width: 20px; height: 20px; fill: var(--hpc); stroke: rgba(0, 0, 0, 0.6); stroke-width: 1.4; filter: drop-shadow(0 0 3px color-mix(in srgb, var(--hpc) 55%, transparent)); }
+.sk-party[data-level='low'] .sk-heart { animation: sk-beat 0.7s ease-in-out infinite; }
+.sk-hp-cap { flex: none; font: 900 calc(12px * var(--ts))/1 var(--display); letter-spacing: 0.06em; color: var(--hpc); text-shadow: 0 1px 3px #000; }
+.sk-hp { position: relative; flex: 1; min-width: 40px; height: 12px; border-radius: 99px; overflow: hidden; background: rgba(0, 0, 0, 0.6); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.16); }
+.sk-hp i { position: absolute; inset: 0; transform-origin: left; }
+.sk-hp-lag { background: rgba(255, 92, 92, 0.85); transition: transform 0.55s ease-out 0.25s; }
+.sk-hp-fill { background: linear-gradient(180deg, color-mix(in srgb, var(--hpc) 60%, #fff), var(--hpc) 55%); transition: transform 0.12s linear; }
+.sk-hp.shake { animation: sk-shake 0.26s linear; }
+.sk-hp-num { flex: none; min-width: 3ch; text-align: right; white-space: nowrap; font: 800 calc(14px * var(--ts))/1 var(--display); font-variant-numeric: tabular-nums; text-shadow: 0 1px 3px #000; }
+
+.sk-combo {
+  position: relative; margin-left: auto; display: flex; align-items: baseline; gap: 5px; padding: 2px 10px 5px; border-radius: 10px;
+  transform: skewX(-9deg); background: linear-gradient(120deg, rgba(40, 20, 6, 0.86), rgba(90, 40, 8, 0.86)); border: 1px solid #ffb347;
+  color: #ffe2a8; --cg: #ffb347; overflow: hidden;
+}
+.sk-combo[data-tier='hot'] { --cg: #ff7a2f; border-color: #ff7a2f; color: #fff1d6; background: linear-gradient(120deg, rgba(70, 18, 4, 0.9), rgba(150, 40, 10, 0.9)); }
+.sk-combo[data-tier='max'] { --cg: #ff4fd8; border-color: #ff8af0; color: #fff; background: linear-gradient(120deg, rgba(80, 10, 70, 0.92), rgba(170, 30, 120, 0.92)); box-shadow: 0 0 14px -2px var(--cg); }
+.sk-combo[data-tier='max']::after { content: ''; position: absolute; inset: 0; background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, 0.45) 50%, transparent 70%); transform: translateX(-120%); animation: sk-sheen 1.1s ease-in-out infinite; }
+.sk-combo.pop { animation: sk-pop 0.16s ease-out; }
+.sk-combo.fading { opacity: 0.55; transition: opacity 0.2s; }
+.sk-combo-mult { font: italic 900 calc(20px * var(--ts))/1 var(--display); letter-spacing: 0.01em; font-variant-numeric: tabular-nums; text-shadow: 0 0 8px var(--cg), 0 1px 2px #000; }
+.sk-combo-hits { font: 700 calc(13px * var(--ts))/1 var(--text); opacity: 0.9; white-space: nowrap; }
+.sk-combo-ring { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; background: var(--cg); transform-origin: left; transform: scaleX(var(--g, 1)); }
+
+.sk-combo[hidden] + .sk-atlas-btn { margin-left: auto; } /* right-aligned whether or not a combo is showing */
+.sk-atlas-btn { pointer-events: auto; position: relative; flex: none; width: 44px; height: 44px; border-radius: 50%; display: grid; place-items: center; background: rgba(8, 12, 28, 0.72); border: 1px solid rgba(255, 255, 255, 0.18); }
+.sk-atlas-glyph { width: 22px; height: 22px; background: conic-gradient(var(--c-tempest) 0 25%, var(--c-hearthguard) 0 50%, var(--c-wyrmfire) 0 75%, var(--c-gilded) 0); clip-path: polygon(50% 0, 61% 39%, 100% 50%, 61% 61%, 50% 100%, 39% 61%, 0 50%, 39% 39%); }
+.sk-atlas-btn.has-picks { border-color: #fff; }
+.sk-atlas-btn.has-picks::before { content: ''; position: absolute; inset: -4px; border-radius: 50%; border: 2px solid var(--accent); animation: sk-ping 1.3s ease-out infinite; }
+.sk-atlas-btn.has-picks .sk-atlas-glyph { animation: sk-spin 6s linear infinite; }
+.sk-atlas-badge:empty { display: none; }
+.sk-atlas-badge { position: absolute; top: -3px; right: -3px; min-width: 18px; height: 18px; padding: 0 4px; border-radius: 99px; background: var(--accent); color: var(--accent-ink); font: 800 calc(13px * var(--ts))/18px var(--display); text-align: center; }
+.sk-hold { padding: 3px 10px; border-radius: 99px; background: rgba(8, 12, 28, 0.78); border: 1px dashed rgba(255, 255, 255, 0.35); font: 600 calc(13px * var(--ts))/1.25 var(--text); text-shadow: 0 1px 3px #000; }
+
+.sk-vignette { position: absolute; inset: 0; z-index: 3; pointer-events: none; opacity: 0; box-shadow: inset 0 0 70px 18px rgba(255, 24, 48, 0.95); }
+.sk-vignette.hit { animation: sk-hurt 0.42s ease-out; }
+.reduce-flash .sk-vignette { box-shadow: inset 0 0 50px 6px rgba(255, 24, 48, 0.6); }
+
+.sk-downed { position: absolute; inset: 0; z-index: 6; pointer-events: none; display: grid; place-content: center; justify-items: center; gap: 8px; background: radial-gradient(ellipse at 50% 55%, rgba(60, 0, 10, 0.35), rgba(20, 0, 6, 0.82)); }
+.sk-down-title { font: 900 calc(30px * var(--ts))/1 var(--display); letter-spacing: 0.18em; text-transform: uppercase; color: #ff5a5f; text-shadow: 0 0 18px rgba(255, 60, 70, 0.8), 0 2px 0 #300; }
+.sk-down-sub { font: 600 calc(14px * var(--ts))/1.3 var(--text); color: #ffd9d9; }
+.sk-down-bar { width: 120px; height: 4px; border-radius: 99px; background: rgba(255, 255, 255, 0.18); overflow: hidden; }
+.sk-down-bar i { display: block; height: 100%; background: #ff5a5f; transform-origin: left; transform: scaleX(0); }
+.sk-downed.go .sk-down-title { animation: sk-slam 0.5s cubic-bezier(0.2, 1.6, 0.4, 1); }
+.sk-downed.go { animation: sk-fade-in 0.25s ease-out; }
+
+/* ---------- Guard (bottom-right of the battle, a still 60 px target; the ring meets its edge at the landing) ---------- */
+/* The ability row (hud.ts / style.css, owned by slice-panels2) keeps clear of it: one additive rule, flagged for the merge. */
+.battle:has(> .sk-guard) .abilities { padding-right: 76px; }
+.sk-guard {
+  position: absolute; z-index: 5; right: 8px; bottom: 36px; width: 60px; height: 60px; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 35%, #2b3a6e, #0d1430 70%); border: 2px solid rgba(255, 255, 255, 0.55); --gc: #8ef0a0;
+  box-shadow: 0 4px 0 rgba(0, 0, 0, 0.45); touch-action: none;
+}
+/* D30: Battle Focus lifts the ability row over the chat ticker (style.css); Guard and its result pop ride up with it */
+#app.focus .sk-guard { bottom: calc(var(--bar-pad) + var(--ticker-h) + var(--strip-h) + 26px); }
+#app.focus .sk-guard-pop { bottom: calc(var(--bar-pad) + var(--ticker-h) + var(--strip-h) + 106px); }
+/* D30 phone Focus: the fight is pinned low, so the party HP row leaves the sky for the band between the abilities and the chat
+   ticker (the messages stack above it, inside the reserved --strip-h) */
+html:not([data-layout='drawer']) #app.focus .floor-label > .sk-strip { position: fixed; z-index: 7; left: 12px; right: 12px; top: auto; bottom: calc(var(--bar-pad) + var(--ticker-h) + 8px); margin: 0; padding: 6px 8px; border-radius: 14px; background: rgba(6, 9, 20, 0.62); box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.12); }
+html:not([data-layout='drawer']) #app.focus .sk-strip-row { order: 2; margin-bottom: 0; }
+.sk-guard > b { position: absolute; bottom: -17px; font: 800 calc(13px * var(--ts))/1 var(--display); letter-spacing: 0.08em; text-shadow: 0 1px 3px #000; }
+/* the bound key (desktop only: a phone has no keyboard): a small cap on the button's top edge */
+.sk-guard-key { position: absolute; top: -9px; left: 50%; transform: translateX(-50%); padding: 1px 6px; border-radius: 6px; background: #0d1430; border: 1px solid rgba(255, 255, 255, 0.55); font: 800 calc(11px * var(--ts))/1.2 var(--mono, monospace); white-space: nowrap; pointer-events: none; }
+html:not([data-layout='drawer']) .sk-guard-key { display: none; }
+.sk-guard-glyph { width: 26px; height: 30px; background: linear-gradient(180deg, #fff, #9fb6ff); clip-path: polygon(50% 0, 100% 16%, 92% 60%, 50% 100%, 8% 60%, 0 16%); }
+.sk-guard-ring { position: absolute; inset: -3px; border-radius: 50%; border: 3px solid var(--gc); opacity: 0; pointer-events: none; transform: scale(2.6); }
+.sk-guard[data-tier='easy'] { --gc: #8ef0a0; }
+.sk-guard[data-tier='normal'] { --gc: #ffd166; }
+.sk-guard[data-tier='hard'] { --gc: #ff8a5c; }
+.sk-guard[data-tier='nope'] { --gc: #ff3b4e; }
+.sk-guard[data-tier]:not([data-tier='']) .sk-guard-ring { opacity: 0.95; }
+.sk-guard.near { border-color: var(--gc); }
+.sk-guard[data-tier='nope'] .sk-guard-glyph { background: #ff3b4e; }
+.sk-guard.off { opacity: 0.45; }
+.sk-guard.press { animation: sk-press 0.18s ease-out; }
+.sk-guard-pop { position: absolute; z-index: 6; right: 6px; bottom: 116px; padding: 3px 10px; border-radius: 8px; pointer-events: none; font: italic 900 calc(18px * var(--ts))/1.1 var(--display); text-shadow: 0 2px 6px #000; white-space: nowrap; }
+.sk-guard-pop[data-kind='perfect'] { color: #ffe066; background: rgba(60, 40, 0, 0.75); }
+.sk-guard-pop[data-kind='good'] { color: #9ff0ff; background: rgba(0, 30, 50, 0.75); }
+.sk-guard-pop[data-kind='whiff'], .sk-guard-pop[data-kind='locked'] { color: #ffb0b0; background: rgba(50, 0, 10, 0.75); font-size: calc(14px * var(--ts)); }
+.sk-guard-pop.go { animation: sk-pop-up 0.9s ease-out forwards; }
+.sk-tip { text-align: center; padding: 3px 10px; border-radius: 99px; background: rgba(8, 12, 28, 0.9); border: 1px solid var(--accent); font: 700 calc(13px * var(--ts))/1.25 var(--text); pointer-events: none; }
+/* one message line under the HP row (a short phone has no room for two above the abilities) */
+.sk-strip:has(> .sk-tip:not([hidden])) > :is(.sk-hold, .sk-ko), .sk-strip:has(> .sk-hold:not([hidden])) > .sk-ko { display: none; } /* tip > hold > KO */
+.sk-ko { padding: 2px 8px; border-radius: 99px; background: rgba(40, 6, 12, 0.8); border: 1px solid rgba(255, 90, 95, 0.55); font: 700 calc(13px * var(--ts))/1.25 var(--text); color: #ffd0d0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; }
+@keyframes sk-press { 50% { transform: scale(0.9); } }
+@keyframes sk-pop-up { 0% { transform: translateY(8px) scale(1.2); opacity: 0; } 15% { transform: translateY(0) scale(1); opacity: 1; } 75% { opacity: 1; } 100% { transform: translateY(-14px); opacity: 0; } }
+
+/* ---------- Sky Atlas ---------- */
+.sk-atlas { position: absolute; inset: 0; z-index: 25; display: grid; grid-template-rows: auto minmax(0, 1fr) auto; overflow: hidden; color: var(--ink); background: #060a1c; }
+.sk-atlas.in { animation: sk-open 0.32s ease-out; }
+.sk-at-sky { position: absolute; inset: 0; z-index: 0; overflow: hidden;
+  background:
+    radial-gradient(1.5px 1.5px at 12% 18%, #fff8, transparent), radial-gradient(1px 1px at 68% 9%, #fff9, transparent),
+    radial-gradient(1.5px 1.5px at 84% 42%, #fff6, transparent), radial-gradient(1px 1px at 33% 61%, #fff7, transparent),
+    radial-gradient(1px 1px at 52% 83%, #fff5, transparent), radial-gradient(1.5px 1.5px at 7% 77%, #fff6, transparent),
+    radial-gradient(ellipse at 50% 120%, color-mix(in srgb, var(--accent) 30%, transparent), transparent 60%),
+    linear-gradient(180deg, #050816 0%, #12163a 45%, #2a1d4f 100%); }
+.sk-clouds { position: absolute; inset: -20%; will-change: transform; }
+.sk-clouds i { position: absolute; width: 60%; height: 22%; border-radius: 50%; background: radial-gradient(closest-side, rgba(190, 200, 255, 0.09), transparent); animation: sk-drift 28s ease-in-out infinite alternate; }
+.sk-clouds i:nth-child(1) { left: 5%; top: 12%; }
+.sk-clouds i:nth-child(2) { left: 45%; top: 48%; animation-duration: 36s; animation-delay: -9s; }
+.sk-clouds i:nth-child(3) { left: 15%; top: 78%; animation-duration: 31s; animation-delay: -17s; }
+.sk-clouds.l2 i { width: 70%; height: 26%; background: radial-gradient(closest-side, rgba(255, 210, 240, 0.07), transparent); }
+.sk-clouds.l3 i { width: 90%; height: 30%; background: radial-gradient(closest-side, rgba(160, 230, 255, 0.06), transparent); }
+
+.sk-at-head { position: relative; z-index: 2; display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; padding: calc(var(--safe-top) + 10px) 14px 6px 16px; }
+.sk-at-head h2 { font: 800 calc(20px * var(--ts))/1.2 var(--display); letter-spacing: 0.02em; }
+.sk-at-sub { margin-top: 2px; font: 600 calc(13px * var(--ts))/1.3 var(--text); color: var(--ink-2); }
+.sk-atlas.can-pick .sk-at-sub { color: var(--accent); }
+.sk-at-x { flex: none; min-width: 64px; height: 44px; padding: 0 14px; border-radius: 99px; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); font: 700 calc(14px * var(--ts))/1 var(--text); }
+
+.sk-map { position: relative; z-index: 1; overflow: hidden; overflow: clip; touch-action: none; cursor: grab; }
+.sk-map:active { cursor: grabbing; }
+.sk-world { position: absolute; left: 0; top: 0; transform-origin: 0 0; will-change: transform; }
+.sk-world.easing { transition: transform 0.35s ease; }
+.sk-links { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+.sk-link { fill: none; stroke: rgba(200, 215, 255, 0.14); stroke-width: 2; stroke-linecap: round; }
+.sk-link.open { stroke: rgba(255, 255, 255, 0.7); stroke-width: 2.5; stroke-dasharray: 2 9; animation: sk-flow 0.75s linear infinite; }
+.sk-link.open.chosen, .sk-link.riding { stroke: var(--rc, #fff); stroke-width: 3.5; }
+.sk-link.lit { stroke: var(--rc, #fff); stroke-width: 3.5; stroke-dasharray: 10 6; animation: sk-flow-slow 2.4s linear infinite; opacity: 0.95; }
+.sk-comet { fill: #fff; filter: drop-shadow(0 0 6px #fff) drop-shadow(0 0 12px var(--accent)); }
+
+.sk-node { position: absolute; left: 0; top: 0; width: 0; height: 0; --rc: var(--c-all); --lw: 84px; }
+.sk-node[data-route='tempest'] { --rc: var(--c-tempest); }
+.sk-node[data-route='hearthguard'] { --rc: var(--c-hearthguard); }
+.sk-node[data-route='wyrmfire'] { --rc: var(--c-wyrmfire); }
+.sk-node[data-route='gilded'] { --rc: var(--c-gilded); }
+.sk-isle { --d: 52px; position: absolute; left: calc(var(--d) / -2); top: calc(var(--d) / -2); width: var(--d); height: var(--d); border-radius: 50%; touch-action: none; }
+.sk-rock {
+  position: absolute; inset: 0; border-radius: 50%; display: grid; place-items: center;
+  background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--rc) 38%, #1a2140) 0%, #121833 62%, #0a0f24 100%);
+  border: 2px solid color-mix(in srgb, var(--rc) 55%, transparent);
+  box-shadow: 0 7px 0 -2px rgba(4, 6, 16, 0.85), 0 12px 14px -6px rgba(0, 0, 0, 0.6);
+  animation: sk-bob var(--bob, 6s) ease-in-out var(--delay, 0s) infinite alternate;
+}
+.sk-rock::after { content: ''; position: absolute; left: 22%; right: 22%; top: 86%; height: 38%; background: linear-gradient(180deg, #1b2245, #0b1024); clip-path: polygon(0 0, 100% 0, 60% 100%, 42% 70%); z-index: -1; }
+.sk-ico { width: 30px; height: 30px; border-radius: 50%; background: center / contain no-repeat; }
+.sk-ico:not(.has-art) { background: none; }
+.sk-ico:not(.has-art)::before { content: ''; display: block; width: 16px; height: 16px; margin: 7px; background: var(--rc); clip-path: polygon(50% 0, 62% 38%, 100% 50%, 62% 62%, 50% 100%, 38% 62%, 0 50%, 38% 38%); }
+.sk-ico.gate::before { width: 22px; height: 22px; margin: 4px; background: conic-gradient(var(--c-tempest) 0 25%, var(--c-hearthguard) 0 50%, var(--c-wyrmfire) 0 75%, var(--c-gilded) 0); }
+.sk-label {
+  position: absolute; top: 34px; left: calc(var(--lw) / -2); width: var(--lw); text-align: center; pointer-events: none;
+  font: 700 calc(13px * var(--ts))/1.2 var(--text); text-shadow: 0 1px 3px #000, 0 0 8px #000;
+  display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
+}
+.sk-node.cap .sk-label { top: 40px; }
+.sk-rank:empty { display: none; }
+.sk-rank { position: absolute; left: 18px; top: -34px; padding: 1px 6px; border-radius: 99px; background: var(--rc); color: #120c2a; font: 800 calc(13px * var(--ts))/1.3 var(--display); }
+.sk-node.cap .sk-isle { --d: 62px; }
+.sk-node.cap .sk-rock { border-width: 3px; }
+.sk-node.cap .sk-rock::before { content: ''; position: absolute; inset: -7px; border-radius: 50%; border: 2px dashed color-mix(in srgb, var(--rc) 70%, transparent); animation: sk-spin 14s linear infinite; }
+.sk-node.jet .sk-isle { --d: 56px; }
+.sk-node.jet .sk-rock { background: radial-gradient(circle at 50% 35%, #e9defc 0%, #7a63c9 55%, #2a1d5c 100%); }
+.sk-node.origin .sk-isle { --d: 56px; }
+.sk-node.origin .sk-rock { border-color: rgba(255, 255, 255, 0.6); }
+
+.sk-node[data-state='locked'] .sk-rock { opacity: 0.6; filter: saturate(0.45); }
+.sk-node[data-state='locked'] .sk-label { opacity: 0.62; }
+/* fade the parts, not the node: an opacity group on .sk-node left only the rock's tail visible in WebKit */
+.sk-node[data-state='passed'] .sk-rock { opacity: 0.34; filter: saturate(0.3); }
+.sk-node[data-state='passed'] .sk-label { opacity: 0.4; }
+.sk-node[data-state='taken'] .sk-rock { border-color: var(--rc); box-shadow: 0 7px 0 -2px rgba(4, 6, 16, 0.85), 0 0 22px -2px var(--rc); background: radial-gradient(circle at 50% 35%, color-mix(in srgb, var(--rc) 70%, #fff) 0%, color-mix(in srgb, var(--rc) 45%, #121833) 60%, #0a0f24 100%); }
+.sk-node[data-state='reachable'] .sk-rock { border-color: #fff; }
+.sk-node[data-state='reachable'] .sk-rock > .sk-ico { animation: sk-glint 1.6s ease-in-out infinite; }
+.sk-node[data-state='reachable']::before { content: ''; position: absolute; left: -36px; top: -36px; width: 72px; height: 72px; border-radius: 50%; border: 2px solid var(--rc); animation: sk-ping 1.5s ease-out infinite; pointer-events: none; }
+.sk-node.sel .sk-rock { outline: 3px solid #fff; outline-offset: 4px; }
+.sk-node.burst .sk-rock { animation: sk-burst 0.7s cubic-bezier(0.2, 1.4, 0.4, 1); }
+.sk-node.burst::after { content: ''; position: absolute; left: -40px; top: -40px; width: 80px; height: 80px; border-radius: 50%; background: radial-gradient(closest-side, var(--rc), transparent); animation: sk-flare 0.8s ease-out forwards; pointer-events: none; }
+
+.sk-at-foot { position: relative; z-index: 2; display: flex; align-items: center; gap: 6px; padding: 8px 10px calc(10px + var(--safe-bottom)); background: linear-gradient(180deg, transparent, rgba(4, 6, 18, 0.9) 40%); }
+.sk-routes { flex: 1; min-width: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.sk-route { min-height: 44px; min-width: 0; padding: 4px 4px; border-radius: 10px; display: grid; justify-items: center; align-content: center; gap: 4px; border: 1px solid color-mix(in srgb, var(--rc) 55%, transparent); background: rgba(8, 12, 30, 0.8); }
+.sk-route b { max-width: 100%; font: 700 calc(13px * var(--ts))/1.1 var(--text); color: var(--rc); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.sk-route.bonus { background: color-mix(in srgb, var(--rc) 22%, #0a0e22); box-shadow: 0 0 14px -4px var(--rc); }
+.sk-pips { display: flex; gap: 3px; }
+.sk-pips i { width: 10px; height: 4px; border-radius: 2px; background: rgba(255, 255, 255, 0.2); }
+.sk-pips i.on { background: var(--rc); }
+.sk-zoom { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: rgba(255, 255, 255, 0.08); border: 1px solid rgba(255, 255, 255, 0.2); }
+.sk-zoom i { width: 16px; height: 16px; border: 2px solid #fff; border-radius: 50%; position: relative; }
+.sk-zoom i::after { content: ''; position: absolute; left: 3px; top: 5px; width: 6px; height: 2px; background: #fff; }
+.sk-zoom:not(.out) i::before { content: ''; position: absolute; left: 5px; top: 3px; width: 2px; height: 6px; background: #fff; }
+
+.sk-card {
+  position: absolute; z-index: 3; left: 10px; right: 10px; bottom: calc(66px + var(--safe-bottom)); max-height: 56%; overflow-y: auto;
+  padding: 10px 14px 12px; border-radius: 16px; background: rgba(10, 14, 32, 0.97); border: 1px solid var(--rc, #fff);
+  box-shadow: 0 -10px 30px -12px var(--rc, #000); animation: sk-rise 0.22s ease-out;
+}
+.sk-card:not([data-route]) { --rc: var(--c-all); } /* a route's own colour otherwise (the [data-route] rules above) */
+.sk-card-top { display: flex; justify-content: space-between; align-items: center; }
+.sk-card-route { font: 800 calc(13px * var(--ts))/1.2 var(--text); color: var(--rc); letter-spacing: 0.06em; text-transform: uppercase; }
+.sk-card-x { width: 44px; height: 32px; margin: -4px -8px -4px 0; position: relative; }
+.sk-card-x::before, .sk-card-x::after { content: ''; position: absolute; left: 15px; top: 15px; width: 14px; height: 2px; background: var(--ink-2); transform: rotate(45deg); }
+.sk-card-x::after { transform: rotate(-45deg); }
+.sk-card h3 { margin-top: 2px; font: 800 calc(18px * var(--ts))/1.25 var(--display); }
+.sk-card-text { margin-top: 4px; font: 500 calc(14px * var(--ts))/1.35 var(--text); color: #dfe7fb; }
+.sk-card-stats { margin-top: 8px; display: grid; gap: 4px; padding: 6px 8px; border-radius: 10px; background: rgba(255, 255, 255, 0.05); }
+.sk-stat { display: flex; justify-content: space-between; gap: 10px; font: 600 calc(13px * var(--ts))/1.3 var(--text); }
+.sk-stat span { color: var(--ink-2); }
+.sk-stat b { font: 800 calc(14px * var(--ts))/1.3 var(--display); font-variant-numeric: tabular-nums; color: var(--rc); text-align: right; }
+.sk-card-note { margin-top: 6px; font: 600 calc(13px * var(--ts))/1.3 var(--text); color: var(--ink-2); }
+.sk-take { margin-top: 10px; width: 100%; height: 44px; border-radius: 12px; background: var(--rc); color: #0c0f22; font: 800 calc(14px * var(--ts))/1 var(--text); letter-spacing: 0.02em; }
+.sk-take:disabled { opacity: 0.45; }
+
+@keyframes sk-pop { 0% { transform: skewX(-9deg) scale(1.28); } 100% { transform: skewX(-9deg) scale(1); } }
+@keyframes sk-sheen { to { transform: translateX(120%); } }
+@keyframes sk-shake { 0%, 100% { transform: translateX(0); } 25% { transform: translateX(-3px); } 50% { transform: translateX(3px); } 75% { transform: translateX(-2px); } }
+@keyframes sk-beat { 50% { transform: scale(1.25); } }
+@keyframes sk-hurt { 0% { opacity: var(--k, 0.6); } 100% { opacity: 0; } }
+@keyframes sk-slam { 0% { transform: scale(2.2); opacity: 0; } 100% { transform: scale(1); opacity: 1; } }
+@keyframes sk-fade-in { from { opacity: 0; } }
+@keyframes sk-ping { 0% { transform: scale(0.82); opacity: 0.9; } 100% { transform: scale(1.3); opacity: 0; } }
+@keyframes sk-spin { to { transform: rotate(1turn); } }
+@keyframes sk-open { from { opacity: 0; transform: scale(1.04); } }
+@keyframes sk-drift { from { transform: translateX(-24px); } to { transform: translateX(36px); } }
+@keyframes sk-flow { to { stroke-dashoffset: -22; } }
+@keyframes sk-flow-slow { to { stroke-dashoffset: -32; } }
+@keyframes sk-bob { from { transform: translateY(-3px); } to { transform: translateY(3px); } }
+@keyframes sk-glint { 50% { transform: scale(1.12); } }
+@keyframes sk-burst { 0% { transform: scale(1); } 40% { transform: scale(1.38); } 100% { transform: scale(1); } }
+@keyframes sk-flare { 0% { transform: scale(0.4); opacity: 0.9; } 100% { transform: scale(2.2); opacity: 0; } }
+@keyframes sk-rise { from { transform: translateY(14px); opacity: 0; } }
+@media (prefers-reduced-motion: reduce) {
+  .sk-strip *, .sk-atlas *, .sk-atlas, .sk-downed, .sk-downed *, .sk-vignette { animation: none !important; transition: none !important; }
+}

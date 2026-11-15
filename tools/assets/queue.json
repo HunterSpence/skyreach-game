@@ -1,0 +1,2882 @@
+[
+  {
+    "id": "climber",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy sky climber hero character, silver-white hair, brass goggles, teal wind cloak with gold trim, glowing crystal ice axe, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1001027108
+  },
+  {
+    "id": "climber",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy sky climber hero character, silver-white hair, brass goggles, teal wind cloak with gold trim, glowing crystal ice axe, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 581117854
+  },
+  {
+    "id": "climber",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy sky climber hero character, silver-white hair, brass goggles, teal wind cloak with gold trim, glowing crystal ice axe, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1436817160
+  },
+  {
+    "id": "climber",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 55057783,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is swinging the glowing crystal ice axe in a powerful overhead strike, leaning into the blow."
+  },
+  {
+    "id": "climber",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 440487117,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is swinging the glowing crystal ice axe in a powerful overhead strike, leaning into the blow."
+  },
+  {
+    "id": "climber",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1833335899,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is swinging the glowing crystal ice axe in a powerful overhead strike, leaning into the blow."
+  },
+  {
+    "id": "climber",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1686505018,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "climber",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 2106546048,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "climber",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 176711446,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew1",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy mountaineer warrior character, stocky mountaineer, coiled rope, iron grappling anchor as a weapon, fur-lined coat, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2060673213
+  },
+  {
+    "id": "crew1",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy mountaineer warrior character, stocky mountaineer, coiled rope, iron grappling anchor as a weapon, fur-lined coat, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1675243783
+  },
+  {
+    "id": "crew1",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy mountaineer warrior character, stocky mountaineer, coiled rope, iron grappling anchor as a weapon, fur-lined coat, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 350028177
+  },
+  {
+    "id": "crew1",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 837693503,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is swinging the iron grappling anchor in a heavy overhead smash."
+  },
+  {
+    "id": "crew1",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 686252421,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is swinging the iron grappling anchor in a heavy overhead smash."
+  },
+  {
+    "id": "crew1",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1608536339,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is swinging the iron grappling anchor in a heavy overhead smash."
+  },
+  {
+    "id": "crew1",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 587594059,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew1",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 973908209,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew1",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1292605543,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew2",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy archer character, lithe ranger, feathered hood, a longbow with swirling wind runes, quiver of glass arrows, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2023087844
+  },
+  {
+    "id": "crew2",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy archer character, lithe ranger, feathered hood, a longbow with swirling wind runes, quiver of glass arrows, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1637650270
+  },
+  {
+    "id": "crew2",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy archer character, lithe ranger, feathered hood, a longbow with swirling wind runes, quiver of glass arrows, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 379305928
+  },
+  {
+    "id": "crew2",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 140709114,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is drawing the longbow and releasing a glowing wind-rune arrow."
+  },
+  {
+    "id": "crew2",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 292183360,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is drawing the longbow and releasing a glowing wind-rune arrow."
+  },
+  {
+    "id": "crew2",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1718447574,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is drawing the longbow and releasing a glowing wind-rune arrow."
+  },
+  {
+    "id": "crew2",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 630295525,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew2",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1016650335,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew2",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1268771529,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew3",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy light mage character, robed scholar, a lantern staff holding a small sun, floating pages, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2035791059
+  },
+  {
+    "id": "crew3",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy light mage character, robed scholar, a lantern staff holding a small sun, floating pages, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1616831849
+  },
+  {
+    "id": "crew3",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy light mage character, robed scholar, a lantern staff holding a small sun, floating pages, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 391763455
+  },
+  {
+    "id": "crew3",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 521672889,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is thrusting the lantern staff forward, releasing a burst of golden light."
+  },
+  {
+    "id": "crew3",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 101796099,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is thrusting the lantern staff forward, releasing a burst of golden light."
+  },
+  {
+    "id": "crew3",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1897298325,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is thrusting the lantern staff forward, releasing a burst of golden light."
+  },
+  {
+    "id": "crew3",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1858951232,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew3",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 2009336314,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew3",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 12794220,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew4",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy storm caller character, wild-haired caller, lightning chains around the forearms, a storm-cloud cape, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2081989206
+  },
+  {
+    "id": "crew4",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy storm caller character, wild-haired caller, lightning chains around the forearms, a storm-cloud cape, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1695675372
+  },
+  {
+    "id": "crew4",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy storm caller character, wild-haired caller, lightning chains around the forearms, a storm-cloud cape, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 303481722
+  },
+  {
+    "id": "crew4",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 2071557488,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is arms thrown wide, lightning chains arcing from the forearms."
+  },
+  {
+    "id": "crew4",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1651516618,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is arms thrown wide, lightning chains arcing from the forearms."
+  },
+  {
+    "id": "crew4",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 360125532,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is arms thrown wide, lightning chains arcing from the forearms."
+  },
+  {
+    "id": "crew4",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1942513912,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew4",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1791048002,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew4",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 499517908,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew5",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy star knight character, armoured knight, a comet-tipped lance, a cape of starfield cloth, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2111490145
+  },
+  {
+    "id": "crew5",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy star knight character, armoured knight, a comet-tipped lance, a cape of starfield cloth, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1691589083
+  },
+  {
+    "id": "crew5",
+    "kind": "unit",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, fantasy star knight character, armoured knight, a comet-tipped lance, a cape of starfield cloth, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 332704077
+  },
+  {
+    "id": "crew5",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1812095283,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is lunging forward with the comet-tipped lance in a piercing thrust."
+  },
+  {
+    "id": "crew5",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1963667593,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is lunging forward with the comet-tipped lance in a piercing thrust."
+  },
+  {
+    "id": "crew5",
+    "kind": "pose",
+    "pose": "attack",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 34340895,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is lunging forward with the comet-tipped lance in a piercing thrust."
+  },
+  {
+    "id": "crew5",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 1,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 949271389,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew5",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 2,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 563997415,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "crew5",
+    "kind": "pose",
+    "pose": "hit",
+    "candidate": 3,
+    "workflow": "qwen_edit",
+    "negative": "",
+    "size": [
+      1024,
+      1024
+    ],
+    "seed": 1452989041,
+    "prompt": "Same character as image 1: identical design, outfit, colours and art style, the same plain flat light grey background, framing and scale. Change only the pose: the character is flinching backward in pain, one arm raised to shield the face, eyes squeezed shut, body recoiling."
+  },
+  {
+    "id": "sentinel-meadow-1",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a small green-crystal golem with moss and tiny flowers, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 6573743
+  },
+  {
+    "id": "sentinel-meadow-1",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a small green-crystal golem with moss and tiny flowers, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 426581781
+  },
+  {
+    "id": "sentinel-meadow-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a cluster of rose-quartz stones orbiting a glowing pink core, abstract floating crystal formation, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 35844342
+  },
+  {
+    "id": "sentinel-meadow-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a cluster of rose-quartz stones orbiting a glowing pink core, abstract floating crystal formation, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 455844172
+  },
+  {
+    "id": "sentinel-cloud-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a round puffy cloud wrapped around a white crystal core, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 375796045
+  },
+  {
+    "id": "sentinel-cloud-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a round puffy cloud wrapped around a white crystal core, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 258957559
+  },
+  {
+    "id": "sentinel-cloud-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a swirling ribbon of wind around a sky-blue shard, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 337678100
+  },
+  {
+    "id": "sentinel-cloud-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a swirling ribbon of wind around a sky-blue shard, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 220847790
+  },
+  {
+    "id": "sentinel-storm-1",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a quadruped of dark slate crystal crackling with lightning, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 99421035
+  },
+  {
+    "id": "sentinel-storm-1",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a quadruped of dark slate crystal crackling with lightning, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 484727505
+  },
+  {
+    "id": "sentinel-storm-2",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a tall stormglass pillar with a humming core, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 128693554
+  },
+  {
+    "id": "sentinel-storm-2",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a tall stormglass pillar with a humming core, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 513991816
+  },
+  {
+    "id": "sentinel-aurora-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a moth with glass wings of shifting aurora light, green and pink, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 373554437
+  },
+  {
+    "id": "sentinel-aurora-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a moth with glass wings of shifting aurora light, green and pink, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 256552127
+  },
+  {
+    "id": "sentinel-aurora-2",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a coiled serpent of shifting aurora crystal, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 335889244
+  },
+  {
+    "id": "sentinel-aurora-2",
+    "kind": "sentinel",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a coiled serpent of shifting aurora crystal, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 218895078
+  },
+  {
+    "id": "sentinel-orbit-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a ring-shaped crystal drone with an amber eye core, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1816188386
+  },
+  {
+    "id": "sentinel-orbit-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a ring-shaped crystal drone with an amber eye core, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1967752280
+  },
+  {
+    "id": "sentinel-orbit-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a dark sphere with orbiting shards, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1845914555
+  },
+  {
+    "id": "sentinel-orbit-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a dark sphere with orbiting shards, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1997486593
+  },
+  {
+    "id": "sentinel-star-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a small round star-spark creature with tiny wings and no legs, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1196793951
+  },
+  {
+    "id": "sentinel-star-1",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a small round star-spark creature with tiny wings and no legs, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1583149541
+  },
+  {
+    "id": "sentinel-star-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a wisp of cosmic dust spiralling around a white-hot core, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1158880774
+  },
+  {
+    "id": "sentinel-star-2",
+    "kind": "sentinel",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a wisp of cosmic dust spiralling around a white-hot core, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1545228220
+  },
+  {
+    "id": "guardian-01",
+    "kind": "guardian",
+    "band": "meadow",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a huge moss-covered green crystal golem with a flower crown, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 170145946
+  },
+  {
+    "id": "guardian-01",
+    "kind": "guardian",
+    "band": "meadow",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a huge moss-covered green crystal golem with a flower crown, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 321743136
+  },
+  {
+    "id": "guardian-01",
+    "kind": "guardian",
+    "band": "meadow",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a huge moss-covered green crystal golem with a flower crown, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1680497078
+  },
+  {
+    "id": "guardian-02",
+    "kind": "guardian",
+    "band": "cloud",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a tall golden-crystal sentinel with a sunrise halo, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 140674755
+  },
+  {
+    "id": "guardian-02",
+    "kind": "guardian",
+    "band": "cloud",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a tall golden-crystal sentinel with a sunrise halo, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 292280185
+  },
+  {
+    "id": "guardian-02",
+    "kind": "guardian",
+    "band": "cloud",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a tall golden-crystal sentinel with a sunrise halo, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1718413295
+  },
+  {
+    "id": "guardian-03",
+    "kind": "guardian",
+    "band": "cloud",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a ram-horned cloud colossus of white crystal, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 161541364
+  },
+  {
+    "id": "guardian-03",
+    "kind": "guardian",
+    "band": "cloud",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a ram-horned cloud colossus of white crystal, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 279559502
+  },
+  {
+    "id": "guardian-03",
+    "kind": "guardian",
+    "band": "cloud",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a ram-horned cloud colossus of white crystal, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1739492824
+  },
+  {
+    "id": "guardian-04",
+    "kind": "guardian",
+    "band": "storm",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a giant of storm clouds and stacked crystal plates, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 217053809
+  },
+  {
+    "id": "guardian-04",
+    "kind": "guardian",
+    "band": "storm",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a giant of storm clouds and stacked crystal plates, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 367438795
+  },
+  {
+    "id": "guardian-04",
+    "kind": "guardian",
+    "band": "storm",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a giant of storm clouds and stacked crystal plates, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1658952541
+  },
+  {
+    "id": "guardian-05",
+    "kind": "guardian",
+    "band": "storm",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a great crystal bird summoning gusts, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 221089862
+  },
+  {
+    "id": "guardian-05",
+    "kind": "guardian",
+    "band": "storm",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a great crystal bird summoning gusts, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 337953276
+  },
+  {
+    "id": "guardian-05",
+    "kind": "guardian",
+    "band": "storm",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a great crystal bird summoning gusts, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1663299946
+  },
+  {
+    "id": "guardian-06",
+    "kind": "guardian",
+    "band": "aurora",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a fortress-golem of slate crystal crowned with lightning rods, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 258682399
+  },
+  {
+    "id": "guardian-06",
+    "kind": "guardian",
+    "band": "aurora",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a fortress-golem of slate crystal crowned with lightning rods, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 375553957
+  },
+  {
+    "id": "guardian-06",
+    "kind": "guardian",
+    "band": "aurora",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a fortress-golem of slate crystal crowned with lightning rods, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1634029363
+  },
+  {
+    "id": "guardian-07",
+    "kind": "guardian",
+    "band": "aurora",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a serpent dragon of aurora glass, coiled in the air, ribbons of green and pink light, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 245974056
+  },
+  {
+    "id": "guardian-07",
+    "kind": "guardian",
+    "band": "aurora",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a serpent dragon of aurora glass, coiled in the air, ribbons of green and pink light, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 396367250
+  },
+  {
+    "id": "guardian-07",
+    "kind": "guardian",
+    "band": "aurora",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a serpent dragon of aurora glass, coiled in the air, ribbons of green and pink light, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1621566724
+  },
+  {
+    "id": "guardian-08",
+    "kind": "guardian",
+    "band": "orbit",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a floating crown-shaped prism splitting light into rainbows, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 99943189
+  },
+  {
+    "id": "guardian-08",
+    "kind": "guardian",
+    "band": "orbit",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a floating crown-shaped prism splitting light into rainbows, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 486298287
+  },
+  {
+    "id": "guardian-08",
+    "kind": "guardian",
+    "band": "orbit",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a floating crown-shaped prism splitting light into rainbows, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1811636793
+  },
+  {
+    "id": "guardian-09",
+    "kind": "guardian",
+    "band": "orbit",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, crystal rings orbiting a planet core, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 70740258
+  },
+  {
+    "id": "guardian-09",
+    "kind": "guardian",
+    "band": "orbit",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, crystal rings orbiting a planet core, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 490616984
+  },
+  {
+    "id": "guardian-09",
+    "kind": "guardian",
+    "band": "orbit",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, crystal rings orbiting a planet core, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1782122510
+  },
+  {
+    "id": "guardian-10",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a dark crystal sphere eclipsing a white core, blazing light at its rim, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 861550024
+  },
+  {
+    "id": "guardian-10",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a dark crystal sphere eclipsing a white core, blazing light at its rim, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 710108274
+  },
+  {
+    "id": "guardian-10",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "hover",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a dark crystal sphere eclipsing a white core, blazing light at its rim, imposing boss, floating in mid-air, nothing beneath it, single subject, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1565807844
+  },
+  {
+    "id": "guardian-11",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a titan of starstone with a comet tail mane, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 848846847
+  },
+  {
+    "id": "guardian-11",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a titan of starstone with a comet tail mane, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 730926661
+  },
+  {
+    "id": "guardian-11",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a titan of starstone with a comet tail mane, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1553350355
+  },
+  {
+    "id": "guardian-12",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a cathedral-like crystal being made of starlight, the summit guardian, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 819913126
+  },
+  {
+    "id": "guardian-12",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a cathedral-like crystal being made of starlight, the summit guardian, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 702001180
+  },
+  {
+    "id": "guardian-12",
+    "kind": "guardian",
+    "band": "star",
+    "stance": "ground",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a cathedral-like crystal being made of starlight, the summit guardian, imposing boss, crystalline construct with a glowing core, standing firmly on flat ground, full body, both feet visible at the bottom of the frame, full body, single character, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 3,
+    "seed": 1590722698
+  },
+  {
+    "id": "bg-meadow-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, dawn sky, rolling green hills far below, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1938314681
+  },
+  {
+    "id": "bg-meadow-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, dawn sky, rolling green hills far below, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1786840067
+  },
+  {
+    "id": "bg-meadow-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered silhouettes of distant mountain ridges and rolling hills in blue-green mist, flat shapes rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1497863045
+  },
+  {
+    "id": "bg-meadow-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered silhouettes of distant mountain ridges and rolling hills in blue-green mist, flat shapes rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1078903359
+  },
+  {
+    "id": "bg-meadow-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a flat stone wall-top walkway with ivy and banners, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2005972389
+  },
+  {
+    "id": "bg-meadow-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a flat stone wall-top walkway with ivy and banners, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1855579167
+  },
+  {
+    "id": "bg-cloud-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a golden sea of clouds, distant cloud-capped mountain peaks, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1141523656
+  },
+  {
+    "id": "bg-cloud-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a golden sea of clouds, distant cloud-capped mountain peaks, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1560483186
+  },
+  {
+    "id": "bg-cloud-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered banks of golden-white cloud with soft glowing tops, flat shapes rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1858437876
+  },
+  {
+    "id": "bg-cloud-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered banks of golden-white cloud with soft glowing tops, flat shapes rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 2009912142
+  },
+  {
+    "id": "bg-cloud-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a carved stone ledge, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1344632350
+  },
+  {
+    "id": "bg-cloud-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a carved stone ledge, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1227630500
+  },
+  {
+    "id": "bg-storm-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, dark thunderheads with lightning, rain streaks, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1104678357
+  },
+  {
+    "id": "bg-storm-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, dark thunderheads with lightning, rain streaks, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1490115695
+  },
+  {
+    "id": "bg-storm-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered silhouettes of dark jagged mountain ridges with low storm clouds at their base, rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1796721641
+  },
+  {
+    "id": "bg-storm-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered silhouettes of dark jagged mountain ridges with low storm clouds at their base, rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1914608211
+  },
+  {
+    "id": "bg-storm-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a wet stone walkway with iron lightning-rod brackets, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 858179726
+  },
+  {
+    "id": "bg-storm-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a wet stone walkway with iron lightning-rod brackets, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 707762484
+  },
+  {
+    "id": "bg-aurora-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a night sky with sweeping aurora curtains, snowy peaks below, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1963521483
+  },
+  {
+    "id": "bg-aurora-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a night sky with sweeping aurora curtains, snowy peaks below, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1812046961
+  },
+  {
+    "id": "bg-aurora-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered silhouettes of snowy mountain ridges, pale blue-white with a faint green glow, rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1606890487
+  },
+  {
+    "id": "bg-aurora-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered silhouettes of snowy mountain ridges, pale blue-white with a faint green glow, rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1187930701
+  },
+  {
+    "id": "bg-aurora-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a crystal walkway, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1235035413
+  },
+  {
+    "id": "bg-aurora-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a crystal walkway, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1351906479
+  },
+  {
+    "id": "bg-orbit-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, the curve of the planet, a thin atmosphere glow, a field of stars, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1257388201
+  },
+  {
+    "id": "bg-orbit-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, the curve of the planet, a thin atmosphere glow, a field of stars, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1408985363
+  },
+  {
+    "id": "bg-orbit-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, the dark curved edge of a planet with a thin glowing atmosphere rim, a flat shape rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1614675605
+  },
+  {
+    "id": "bg-orbit-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, the dark curved edge of a planet with a thin glowing atmosphere rim, a flat shape rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 2033495855
+  },
+  {
+    "id": "bg-orbit-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a metal-and-stone platform, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1780408236
+  },
+  {
+    "id": "bg-orbit-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: a metal-and-stone platform, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1930923542
+  },
+  {
+    "id": "bg-star-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a deep starfield and nebula, a distant glowing star cluster, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1244237231
+  },
+  {
+    "id": "bg-star-far",
+    "kind": "bg-far",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a deep starfield and nebula, a distant glowing star cluster, distant view only, everything resting on the horizon, nothing in the foreground, far background layer, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1394662421
+  },
+  {
+    "id": "bg-star-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered soft bands of glowing purple and pink nebula dust, flat shapes rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1625705363
+  },
+  {
+    "id": "bg-star-mid",
+    "kind": "bg-mid",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, layered soft bands of glowing purple and pink nebula dust, flat shapes rising from the bottom edge, along the bottom of the image, isolated on a plain flat light grey background, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 2045712937
+  },
+  {
+    "id": "bg-star-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: an observatory floor, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 58564908
+  },
+  {
+    "id": "bg-star-near",
+    "kind": "bg-near",
+    "size": [
+      1344,
+      672
+    ],
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, a straight ledge tile from a 2D platformer in strict side elevation: an observatory floor, built as a bare flat horizontal ledge running off the left and right edges of the image along the bottom, its top surface flat and level, ivy and banners hanging on the front face below the top, completely empty and clear above the ledge, isolated on a plain flat light grey background above it, no characters, no text, wide panoramic game background",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 443871382
+  },
+  {
+    "id": "icon-app",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, square mobile app icon, a glowing crystal ice axe against a sunrise sky over a sea of clouds, centered composition, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1057417789
+  },
+  {
+    "id": "icon-app",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, square mobile app icon, a glowing crystal ice axe against a sunrise sky over a sea of clouds, centered composition, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 638565255
+  },
+  {
+    "id": "icon-gold",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a gold coin with a sky-tower emblem, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1895527508
+  },
+  {
+    "id": "icon-gold",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a gold coin with a sky-tower emblem, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1777477102
+  },
+  {
+    "id": "icon-sparks",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a teal four-point spark, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 115802705
+  },
+  {
+    "id": "icon-sparks",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a teal four-point spark, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 535712747
+  },
+  {
+    "id": "icon-embers",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: an orange glowing ember, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1132455642
+  },
+  {
+    "id": "icon-embers",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: an orange glowing ember, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1517729632
+  },
+  {
+    "id": "icon-ability-overdrive",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a fist of light, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 748680231
+  },
+  {
+    "id": "icon-ability-overdrive",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a fist of light, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 899065245
+  },
+  {
+    "id": "icon-ability-goldRush",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a fountain of gold coins, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1199343631
+  },
+  {
+    "id": "icon-ability-goldRush",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a fountain of gold coins, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1584781749
+  },
+  {
+    "id": "icon-ability-skyfall",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a falling meteor with a fiery trail, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1790385369
+  },
+  {
+    "id": "icon-ability-skyfall",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a falling meteor with a fiery trail, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1941851491
+  },
+  {
+    "id": "icon-boon-keenEye",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a keen golden eye with a bright pupil, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1447437832
+  },
+  {
+    "id": "icon-boon-keenEye",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a keen golden eye with a bright pupil, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1330608050
+  },
+  {
+    "id": "icon-boon-twinStrike",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: two crossed glowing blades, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 463595246
+  },
+  {
+    "id": "icon-boon-twinStrike",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: two crossed glowing blades, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 44611412
+  },
+  {
+    "id": "icon-boon-rallyCry",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a battle horn with sound waves, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1201222154
+  },
+  {
+    "id": "icon-boon-rallyCry",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a battle horn with sound waves, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1586521008
+  },
+  {
+    "id": "icon-boon-goldVein",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a rock with a vein of gold running through it, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1530520959
+  },
+  {
+    "id": "icon-boon-goldVein",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a rock with a vein of gold running through it, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1110488261
+  },
+  {
+    "id": "icon-boon-stillAir",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a calm white feather floating inside a ring of still air, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 612020057
+  },
+  {
+    "id": "icon-boon-stillAir",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a calm white feather floating inside a ring of still air, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1031012067
+  },
+  {
+    "id": "icon-boon-stormCharge",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a lightning bolt inside a glowing orb, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 508851028
+  },
+  {
+    "id": "icon-boon-stormCharge",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a lightning bolt inside a glowing orb, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 123544302
+  },
+  {
+    "id": "icon-boon-tailwind",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: swirling wind streaks carrying a small leaf, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1026409208
+  },
+  {
+    "id": "icon-boon-tailwind",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: swirling wind streaks carrying a small leaf, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 606376770
+  },
+  {
+    "id": "icon-boon-heavyHand",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a mailed fist hammering down, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1062715868
+  },
+  {
+    "id": "icon-boon-heavyHand",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a mailed fist hammering down, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 643731558
+  },
+  {
+    "id": "icon-boon-brightCore",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a radiant glowing crystal core, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 278971005
+  },
+  {
+    "id": "icon-boon-brightCore",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a radiant glowing crystal core, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 162108359
+  },
+  {
+    "id": "icon-boon-downpour",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a rain cloud pouring crystal-clear raindrops, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 555311350
+  },
+  {
+    "id": "icon-boon-downpour",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a rain cloud pouring crystal-clear raindrops, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 940585292
+  },
+  {
+    "id": "icon-boon-quickHands",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a pair of nimble hands with speed lines, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1684024119
+  },
+  {
+    "id": "icon-boon-quickHands",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a pair of nimble hands with speed lines, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 2104064653
+  },
+  {
+    "id": "icon-boon-luckyFind",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a four-leaf clover with a small gem, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1796347259
+  },
+  {
+    "id": "icon-boon-luckyFind",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a four-leaf clover with a small gem, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1914389697
+  },
+  {
+    "id": "icon-summit-basecamp",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a basecamp tent on a mountain ledge, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 1929035527
+  },
+  {
+    "id": "icon-summit-basecamp",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a basecamp tent on a mountain ledge, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1811148477
+  },
+  {
+    "id": "icon-summit-longWatch",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a watchtower with a large watching eye, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 828610195
+  },
+  {
+    "id": "icon-summit-longWatch",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: a watchtower with a large watching eye, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 678086441
+  },
+  {
+    "id": "icon-summit-steadyHands",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: two steady hands holding a glowing crystal, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 1,
+    "seed": 2064200530
+  },
+  {
+    "id": "icon-summit-steadyHands",
+    "kind": "icon",
+    "prompt": "Premium mobile game art, hand-painted HD 2D fantasy illustration, rich painterly brushwork, dramatic rim lighting, vivid but harmonious colors, clean readable silhouette, game UI icon: two steady hands holding a glowing crystal, single object, centered, plain flat light grey background, no ground shadow, no text",
+    "negative": "blurry, low quality, deformed, extra limbs, extra fingers, text, watermark, logo, signature, pixel art, frame, border",
+    "size": [
+      1024,
+      1024
+    ],
+    "workflow": "qwen_image",
+    "candidate": 2,
+    "seed": 1644192488
+  },
+  {
+    "id": "music-title",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 110,
+    "keyscale": "D major",
+    "prompt": "uplifting heroic main theme, orchestral, soaring strings and horns, 110 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 664264810
+  },
+  {
+    "id": "music-title",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 110,
+    "keyscale": "D major",
+    "prompt": "uplifting heroic main theme, orchestral, soaring strings and horns, 110 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 1050587600
+  },
+  {
+    "id": "music-meadow",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 100,
+    "keyscale": "G major",
+    "prompt": "gentle folk adventure, acoustic guitar, flute, light strings, hopeful, 100 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 489181104
+  },
+  {
+    "id": "music-meadow",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 100,
+    "keyscale": "G major",
+    "prompt": "gentle folk adventure, acoustic guitar, flute, light strings, hopeful, 100 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 69279242
+  },
+  {
+    "id": "music-cloud",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 96,
+    "keyscale": "D major",
+    "prompt": "airy orchestral, harp arpeggios, soft choir pads, floating feeling, 96 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 1858078504
+  },
+  {
+    "id": "music-cloud",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 96,
+    "keyscale": "D major",
+    "prompt": "airy orchestral, harp arpeggios, soft choir pads, floating feeling, 96 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 2009683602
+  },
+  {
+    "id": "music-storm",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 128,
+    "keyscale": "D minor",
+    "prompt": "driving taiko percussion, tense staccato strings, rumbling brass, 128 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 1956452390
+  },
+  {
+    "id": "music-storm",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 128,
+    "keyscale": "D minor",
+    "prompt": "driving taiko percussion, tense staccato strings, rumbling brass, 128 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 1838434716
+  },
+  {
+    "id": "music-aurora",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 90,
+    "keyscale": "E minor",
+    "prompt": "ethereal shimmering synths with strings and celesta, wonder, 90 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 1695799189
+  },
+  {
+    "id": "music-aurora",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 90,
+    "keyscale": "E minor",
+    "prompt": "ethereal shimmering synths with strings and celesta, wonder, 90 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 2082113071
+  },
+  {
+    "id": "music-orbit",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 104,
+    "keyscale": "A minor",
+    "prompt": "spacey ambient synth pads with a heroic brass motif, 104 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 1858437457
+  },
+  {
+    "id": "music-orbit",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 104,
+    "keyscale": "A minor",
+    "prompt": "spacey ambient synth pads with a heroic brass motif, 104 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 2009911531
+  },
+  {
+    "id": "music-star",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 116,
+    "keyscale": "D minor",
+    "prompt": "cosmic epic orchestral, choir and big percussion, 116 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 559393212
+  },
+  {
+    "id": "music-star",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 116,
+    "keyscale": "D minor",
+    "prompt": "cosmic epic orchestral, choir and big percussion, 116 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 945747974
+  },
+  {
+    "id": "music-guardian",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 140,
+    "keyscale": "E minor",
+    "prompt": "intense boss battle, fast orchestral, brass stabs, pounding drums, 140 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 1,
+    "seed": 1176461423
+  },
+  {
+    "id": "music-guardian",
+    "kind": "music",
+    "workflow": "ace15_turbo_2b",
+    "negative": "",
+    "size": null,
+    "duration": 75,
+    "bpm": 140,
+    "keyscale": "E minor",
+    "prompt": "intense boss battle, fast orchestral, brass stabs, pounding drums, 140 bpm, instrumental, no vocals, video game soundtrack, seamless loop, high quality mix",
+    "candidate": 2,
+    "seed": 1595290069
+  }
+]

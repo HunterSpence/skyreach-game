@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Skyreach">
+  <meta name="theme-color" content="#0a1020">
+  <meta name="color-scheme" content="dark">
+  <title>Skyreach</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="apple-touch-icon" sizes="180x180" href="/icons/icon-180.png">
+  <link rel="icon" type="image/png" href="/icons/icon-192.png">
+</head>
+<body>
+  <div id="app"></div>
+  <!-- Hunter 99: covers the page from the first paint until the start screen is up (app.ts removes it), so the game UI never flashes first -->
+  <div id="boot-cover" style="position:fixed;inset:0;z-index:2147483000;background:radial-gradient(120% 90% at 50% 40%,#16204a 0%,#070a1c 70%);transition:opacity .25s ease"></div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
