@@ -80,7 +80,7 @@ as a playbook: [`docs/making-of/playbook/`](docs/making-of/playbook/00-index.md)
 | `game/src/battle/` | The Phaser battle scene: units, bosses, VFX, sky, duel and raid scenes, audio. |
 | `game/src/ui/`, `game/src/app/` | Screens, panels, HUD, settings, accounts, cloud save, chat, ranks, clans, PvP and raid clients. |
 | `game/sim/` | Balance simulator: player profiles × seeds, pass/fail per balance gate. |
-| `game/tests/` | 51 unit test files (node) and 33 Playwright specs (iPhone sizes in WebKit, desktop in Chromium). |
+| `game/tests/` | 48 unit test files (node) and 35 Playwright specs (iPhone sizes in WebKit, desktop in Chromium). |
 | `game/public/` | Generated art, icons, music, PWA manifest and service worker. |
 | `tools/serve/` | The game host (`serve.mjs`): static files, accounts, cloud saves, scores, chat, clans, duels, raids. |
 | `tools/assets/` | The local art + music pipeline and its license log. |

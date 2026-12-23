@@ -35,3 +35,6 @@ docs/assets/style-samples/*.png
 game/artifacts/
 tools/assets/__pycache__/
 tools/.gpu_ok
+
+# local host data (saves, secret) from the README run command
+/data/
